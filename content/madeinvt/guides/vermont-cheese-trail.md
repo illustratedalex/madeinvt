@@ -5,7 +5,7 @@ title: "How to Use the Vermont Cheese Trail"
 subtitle: "Start with the official Cheese Council map, then build a realistic day around creameries that actually welcome visitors"
 excerpt: "A practical guide to the official Vermont Cheese Trail, including how to read the map’s visitor icons and two verified southern and central stops with published hours."
 articleType: guide
-status: draft
+status: published
 author: MadeInVT Editorial
 featuredImage: ""
 gallery: []

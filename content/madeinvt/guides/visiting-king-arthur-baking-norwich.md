@@ -5,7 +5,7 @@ title: "Visiting King Arthur Baking in Norwich"
 subtitle: "How to plan a flagship campus day at the café, store, and Baking School, using official hours and holiday exceptions"
 excerpt: "A visitor’s guide to King Arthur Baking’s Norwich, Vermont campus, including official store and café hours, holiday closures, parking and campus notes, and how the Baking School fits into a trip."
 articleType: guide
-status: draft
+status: published
 author: MadeInVT Editorial
 featuredImage: ""
 gallery: []

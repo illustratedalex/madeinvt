@@ -92,7 +92,7 @@ describe("MadeInVT draft import", () => {
     const guides = getDraftGuides();
     expect(guides).toHaveLength(5);
     for (const guide of guides) {
-      expect(guide.status).toBe("draft");
+      expect(guide.status).toBe("published");
       expect(guide.body).toContain("## Sources");
       expect(guide.publishedAt).toBe("");
     }
