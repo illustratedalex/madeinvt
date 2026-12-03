@@ -5,7 +5,7 @@ title: "Visiting the Simon Pearce Studio in Quechee"
 subtitle: "Official hours, directions, and how to plan a glassblowing visit at the Ottauquechee River mill"
 excerpt: "A practical visitor guide to Simon Pearce’s flagship Quechee location, using official store hours, glassblowing hours, directions, and contact information from simonpearce.com."
 articleType: guide
-status: draft
+status: published
 author: MadeInVT Editorial
 featuredImage: ""
 gallery: []

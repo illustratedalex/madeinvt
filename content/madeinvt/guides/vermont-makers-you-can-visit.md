@@ -5,7 +5,7 @@ title: "Vermont Makers You Can Actually Visit"
 subtitle: "Working studios, flagship shops, and creamery viewing rooms — plus how to find open-studio days without guessing"
 excerpt: "A practical guide to Vermont maker visits you can plan from official hours, including Simon Pearce, King Arthur Baking, and Grafton Village Cheese, and a method for finding other studios that welcome visitors."
 articleType: guide
-status: draft
+status: published
 author: MadeInVT Editorial
 featuredImage: ""
 gallery: []

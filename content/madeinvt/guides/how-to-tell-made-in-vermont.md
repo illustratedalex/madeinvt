@@ -5,7 +5,7 @@ title: "How to Tell If Something Is Really Made in Vermont"
 subtitle: "A shopper’s guide to Vermont’s official origin rules for food and non-food products, and the questions worth asking before you buy"
 excerpt: "Vermont has written rules for words like “local,” “made in Vermont,” and similar claims. This guide explains the official food definition, how non-food products are treated, and how to shop with more confidence."
 articleType: guide
-status: draft
+status: published
 author: MadeInVT Editorial
 featuredImage: ""
 gallery: []
