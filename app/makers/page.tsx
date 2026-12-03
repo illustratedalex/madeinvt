@@ -3,7 +3,7 @@ import Link from "next/link";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { createPageMetadata } from "@/lib/seo";
-import { vermont100Makers } from "@/data/vermont100Makers";
+import { makerDirectory } from "@/data/vermont100Makers";
 
 type MakersPageProps = {
   searchParams: Promise<{
@@ -45,7 +45,7 @@ export default async function MakersPage({ searchParams }: MakersPageProps) {
   const customOrdersFilter = normalizeToggle(params.customOrders);
   const selectedStatus = params.status?.trim() || "All";
 
-  const allMakers = [...vermont100Makers];
+  const allMakers = [...makerDirectory];
   const crafts = [...new Set(allMakers.map((maker) => maker.category).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const selectedCraft = crafts.some((craft) => craft === requestedCraft)
     ? requestedCraft
@@ -73,7 +73,14 @@ export default async function MakersPage({ searchParams }: MakersPageProps) {
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-(--color-maple-gold)">MadeInVT Directory</p>
           <h1 className="mt-3 text-4xl font-semibold md:text-5xl">Vermont Makers</h1>
           <p className="mt-3 max-w-3xl text-base leading-8 text-slate-200">
-            Discover the public maker directory sourced from our Vermont 100 Makers editorial catalog.
+            The directory includes the Vermont 100 editorial catalog and drafted statewide maker records. Profiles marked Research are basic and not verified.
+          </p>
+          <p className="mt-4 text-sm font-semibold text-[#f8f2e4]">
+            <Link href="/categories" className="underline underline-offset-4">Categories</Link>
+            {" · "}
+            <Link href="/regions" className="underline underline-offset-4">Regions</Link>
+            {" · "}
+            <Link href="/businesses" className="underline underline-offset-4">Studio listings</Link>
           </p>
         </div>
       </section>

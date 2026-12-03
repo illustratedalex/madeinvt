@@ -18,8 +18,10 @@ import { StorySummary } from "@/components/story/StorySummary";
 import { StorySidebar } from "@/components/story/StorySidebar";
 import { CompassEngine } from "@/lib/compass/CompassEngine";
 import { DiscoveryService } from "@/lib/discovery/DiscoveryService";
+import { MarkdownBody } from "@/components/content/MarkdownBody";
+import { getDraftGuideBySlug, getDraftGuides } from "@/lib/content/madeinvtContent";
 import { articleJsonLd } from "@/lib/jsonLd";
-import { createArticleMetadata } from "@/lib/seo";
+import { absoluteUrl, createArticleMetadata } from "@/lib/seo";
 import { getArticleBySlug, getPublishedArticles } from "@/repositories/ArticleRepository";
 import type { Article } from "@/types/Article";
 import type { Story } from "@/types/Story";
@@ -30,14 +32,16 @@ interface GuideDetailPageProps {
 
 export async function generateStaticParams() {
   const articles = await getPublishedArticles();
-  return articles.map((article) => ({ slug: article.slug }));
+  const slugs = new Set([...articles.map((article) => article.slug), ...getDraftGuides().map((article) => article.slug)]);
+  return [...slugs].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: GuideDetailPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const article = await getArticleBySlug(slug);
+  const published = await getArticleBySlug(slug);
+  const article = published?.status === "published" ? published : getDraftGuideBySlug(slug);
 
-  if (!article || article.status !== "published") {
+  if (!article) {
     return {
       title: "Guide Not Found | MadeInVT",
       description: "This guide is not currently available.",
@@ -48,12 +52,49 @@ export async function generateMetadata({ params }: GuideDetailPageProps): Promis
   return createArticleMetadata(article);
 }
 
+function DraftGuidePage({ article }: { article: Article }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.excerpt,
+    author: { "@type": "Person", name: article.author },
+    dateModified: article.updatedAt,
+    mainEntityOfPage: absoluteUrl(`/guides/${article.slug}`),
+    url: absoluteUrl(`/guides/${article.slug}`),
+  };
+
+  return (
+    <main className="min-h-screen bg-(--color-cream) text-(--color-slate)">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <Navbar />
+      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Guides", href: "/guides" }, { label: article.title }]} />
+      <article className="mx-auto max-w-3xl space-y-6 px-6 py-10 sm:px-8 lg:px-10">
+        <header className="space-y-3">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#1f3b2f]">Draft guide</p>
+          <h1 className="text-4xl font-semibold text-slate-900">{article.title}</h1>
+          {article.subtitle ? <p className="text-lg leading-8 text-slate-700">{article.subtitle}</p> : null}
+          <p className="text-sm text-slate-600">{article.author} · Updated {article.updatedAt.slice(0, 10)} · Status: draft</p>
+        </header>
+        <MarkdownBody markdown={article.body} />
+      </article>
+      <Footer />
+    </main>
+  );
+}
+
 export default async function GuideDetailPage({ params }: GuideDetailPageProps) {
   const { slug } = await params;
-  const article = await getArticleBySlug(slug);
+  const published = await getArticleBySlug(slug);
+  const draft = getDraftGuideBySlug(slug);
+  const article = published?.status === "published" ? published : draft;
 
-  if (!article || article.status !== "published") {
+  if (!article) {
     notFound();
+  }
+
+  if (article.status !== "published") {
+    return <DraftGuidePage article={article} />;
   }
 
   const [relatedPlaces, relatedCollections, relatedEvents, relatedDeals, compassPlaces, compassCollections, compassEvents, compassDeals] = await Promise.all([

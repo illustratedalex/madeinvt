@@ -5,6 +5,7 @@ import { getPublishedDeals } from "@/repositories/DealRepository";
 import { getPublishedEvents } from "@/repositories/EventRepository";
 import { getPlaces } from "@/repositories/PlaceRepository";
 import { getCollections } from "@/lib/repositories/collectionRepository";
+import { getDraftContentPaths, getDraftGuides } from "@/lib/content/madeinvtContent";
 import { absoluteUrl } from "@/lib/seo";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -136,5 +137,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  return [...staticEntries, ...placeEntries, ...businessEntries, ...collectionEntries, ...eventEntries, ...articleEntries, ...dealEntries];
+  const publishedGuideSlugs = new Set(articles.map((article) => article.slug));
+  const draftGuideEntries: MetadataRoute.Sitemap = getDraftGuides()
+    .filter((article) => !publishedGuideSlugs.has(article.slug))
+    .map((article) => ({
+      url: absoluteUrl(`/guides/${article.slug}`),
+      lastModified: new Date(article.updatedAt),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    }));
+
+  const draftContentEntries: MetadataRoute.Sitemap = getDraftContentPaths()
+    .filter((path) => !path.startsWith("/guides/"))
+    .map((path) => ({
+      url: absoluteUrl(path),
+      changeFrequency: "weekly" as const,
+      priority: path === "/categories" || path === "/regions" || path === "/faq" ? 0.6 : 0.65,
+    }));
+
+  const combined = [...staticEntries, ...placeEntries, ...businessEntries, ...collectionEntries, ...eventEntries, ...articleEntries, ...draftGuideEntries, ...draftContentEntries, ...dealEntries];
+  const seen = new Set<string>();
+  return combined.filter((entry) => {
+    if (seen.has(entry.url)) return false;
+    seen.add(entry.url);
+    return true;
+  });
 }

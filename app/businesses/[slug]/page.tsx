@@ -17,6 +17,7 @@ import {
 } from "@/lib/businessListings";
 import { getBusinessListingBySlugWithLiveClaimStatus } from "@/lib/businessListings.server";
 import { getBusinessRelationshipSnapshot } from "@/lib/graph/RelationshipQueries";
+import { getListingProvenance } from "@/lib/content/listingProvenance";
 import { createPageMetadata } from "@/lib/seo";
 
 interface BusinessPageProps {
@@ -63,6 +64,7 @@ export default async function BusinessPage({ params }: BusinessPageProps) {
     notFound();
   }
 
+  const provenance = getListingProvenance(listing);
   const claimMessage = listing.claimStatus === "unclaimed"
     ? "Own this business? Claim this listing to help keep your information current and unlock partner tools."
     : listing.claimStatus === "pending"
@@ -279,11 +281,36 @@ export default async function BusinessPage({ params }: BusinessPageProps) {
             {listing.isVerified ? <Badge variant="forest">Personally Visited</Badge> : null}
             {listing.isVerified ? <Badge variant="amber">Photo Verified</Badge> : null}
             {listing.isVerified ? <Badge variant="featured">MadeInVT Recommended</Badge> : null}
-            {!listing.isVerified ? <Badge variant="subtle">Verification in progress</Badge> : null}
+            {!listing.isVerified ? <Badge variant="subtle">Not verified</Badge> : null}
           </div>
         </article>
 
-        <TravelerExperiences listingType={listing.category} />
+        {provenance ? (
+          <article className="rounded-[28px] border border-[#e8dfc8] bg-white p-6 shadow-sm">
+            <h2 className="text-xl font-semibold text-slate-900">Sources</h2>
+            <p className="mt-3 text-sm leading-7 text-slate-700">{provenance.notes}</p>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-700">
+              {provenance.sources.map((source) => (
+                <li key={source}>
+                  {source.startsWith("http://") || source.startsWith("https://") ? (
+                    <a href={source} className="font-semibold text-[#1f3b2f] underline underline-offset-4" rel="noreferrer" target="_blank">
+                      {source}
+                    </a>
+                  ) : (
+                    source
+                  )}
+                </li>
+              ))}
+            </ul>
+            {provenance.includesOpenStreetMap ? (
+              <p className="mt-3 text-sm leading-7 text-slate-600">
+                Map facts derived from OpenStreetMap contributors. © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+              </p>
+            ) : null}
+          </article>
+        ) : null}
+
+        {listing.isVerified ? <TravelerExperiences listingType={listing.category} /> : null}
       </section>
 
       <Footer />

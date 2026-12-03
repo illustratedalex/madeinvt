@@ -6,7 +6,7 @@ import Navbar from "@/components/Navbar";
 import { MakerDNA } from "@/components/makers/MakerDNA";
 import { getApprovedMakerGalleryImages } from "@/lib/makers/gallery";
 import { createPageMetadata } from "@/lib/seo";
-import { vermont100Makers } from "@/data/vermont100Makers";
+import { makerDirectory } from "@/data/vermont100Makers";
 import type { MakerDNA as MakerDNAType } from "@/types/MakerDNA";
 
 const PROFILE_PROGRESS_COPY = "MadeInVT profile in progress. Details may be incomplete.";
@@ -45,12 +45,12 @@ const materialHints: Record<string, string[]> = {
 };
 
 export async function generateStaticParams() {
-  return vermont100Makers.map((maker) => ({ slug: maker.slug }));
+  return makerDirectory.map((maker) => ({ slug: maker.slug }));
 }
 
 export async function generateMetadata({ params }: MakerPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const maker = vermont100Makers.find((entry) => entry.slug === slug);
+  const maker = makerDirectory.find((entry) => entry.slug === slug);
 
   if (!maker) {
     return createPageMetadata({
@@ -69,12 +69,12 @@ export async function generateMetadata({ params }: MakerPageProps): Promise<Meta
 }
 
 function buildMakerDNA(slug: string): MakerDNAType {
-  const maker = vermont100Makers.find((entry) => entry.slug === slug);
+  const maker = makerDirectory.find((entry) => entry.slug === slug);
   if (!maker) {
     throw new Error(`Maker not found for slug: ${slug}`);
   }
 
-  const related = vermont100Makers
+  const related = makerDirectory
     .filter((entry) => entry.id !== maker.id && (entry.category === maker.category || entry.region === maker.region))
     .slice(0, 4);
 
@@ -103,14 +103,14 @@ function buildMakerDNA(slug: string): MakerDNAType {
 
 export default async function MakerProfilePage({ params }: MakerPageProps) {
   const { slug } = await params;
-  const maker = vermont100Makers.find((entry) => entry.slug === slug);
+  const maker = makerDirectory.find((entry) => entry.slug === slug);
 
   if (!maker) {
     notFound();
   }
 
   const makerDNA = buildMakerDNA(slug);
-  const relatedMakers = vermont100Makers
+  const relatedMakers = makerDirectory
     .filter((entry) => entry.id !== maker.id && (entry.category === maker.category || entry.region === maker.region))
     .slice(0, 6);
   const profileIncomplete = !maker.studio || !maker.town || !maker.region || !maker.website || maker.editorialStatus !== "Published";

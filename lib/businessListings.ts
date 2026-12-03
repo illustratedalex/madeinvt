@@ -1,4 +1,4 @@
-import { basicBusinessListings } from "@/data/basicBusinessListings";
+import { basicBusinessListings, draftMakerListings } from "@/data/basicBusinessListings";
 import type { BusinessListing, BusinessListingClaimStatus, BusinessListingStatus } from "@/types/BusinessListing";
 
 const categoryIcons: Record<string, string> = {
@@ -17,6 +17,33 @@ const categoryIcons: Record<string, string> = {
   Restaurant: "🍽️",
   Shopping: "🛍️",
   Winery: "🍷",
+  Glass: "🥃",
+  Pottery: "🏺",
+  Ceramics: "🏺",
+  Woodworking: "🪵",
+  Furniture: "🪑",
+  Jewelry: "💍",
+  "Fiber Arts": "🧶",
+  Painting: "🎨",
+  Photography: "📷",
+  Printmaking: "🖨️",
+  Metalwork: "⚒️",
+  Blacksmith: "⚒️",
+  Breweries: "🍺",
+  Distilleries: "🥃",
+  "Cheese Makers": "🧀",
+  Chocolate: "🍫",
+  "Coffee Roasters": "☕",
+  Maple: "🍁",
+  Maker: "🛠️",
+  "Home Decor": "🏡",
+  Leather: "👜",
+  "Soap Makers": "🧼",
+  Candles: "🕯️",
+  Toys: "🧸",
+  "Musical Instruments": "🎸",
+  "Knife Making": "🔪",
+  Quilting: "🧵",
 };
 
 const requiredBusinessFilters = [
@@ -51,6 +78,24 @@ const serviceCategories = new Set(["Bakery", "Distillery", "Farm Stand", "Genera
 
 export function getBusinessListings() {
   return basicBusinessListings;
+}
+
+export function getDraftMakerListings() {
+  return draftMakerListings;
+}
+
+export function sortBusinessListings(listings: BusinessListing[]) {
+  return [...listings].sort((left, right) => left.town.localeCompare(right.town) || left.name.localeCompare(right.name));
+}
+
+export function getDraftMakerListingsForCategories(categories: string[]) {
+  const selected = new Set(categories);
+  return sortBusinessListings(draftMakerListings.filter((listing) => selected.has(listing.category)));
+}
+
+export function getDraftMakerListingsForCounties(counties: string[]) {
+  const selected = new Set(counties);
+  return sortBusinessListings(draftMakerListings.filter((listing) => selected.has(listing.county)));
 }
 
 export function getBusinessListingBySlug(slug: string) {

@@ -1,7 +1,6 @@
+import importedBusinessListings from "@/data/madeinvt/business-listings.json";
+import { BASIC_LISTING_DESCRIPTION, mergeBusinessListings } from "@/lib/listings/mergeBusinessListings";
 import type { BusinessListing } from "@/types/BusinessListing";
-
-const BASIC_DESCRIPTION =
-  "Basic MadeInVT listing. Details may be incomplete. Business owners can claim this page to update information.";
 
 type BasicListingSeed = {
   name: string;
@@ -30,7 +29,7 @@ function createBasicListing(seed: BasicListingSeed, index: number): BusinessList
     address: seed.address ?? "",
     phone: seed.phone ?? "",
     website: seed.website ?? "",
-    description: BASIC_DESCRIPTION,
+    description: BASIC_LISTING_DESCRIPTION,
     status: "basic",
     claimStatus: "unclaimed",
     source: "southernvt_seeded",
@@ -217,4 +216,11 @@ const seeds = Object.entries(seedsByTown)
   .sort(([left], [right]) => left.localeCompare(right))
   .flatMap(([, townSeeds]) => [...townSeeds].sort((left, right) => left.name.localeCompare(right.name)));
 
-export const basicBusinessListings: BusinessListing[] = seeds.map(createBasicListing);
+const southernVermontSeedListings: BusinessListing[] = seeds.map(createBasicListing);
+
+const mergedBusinessListings = mergeBusinessListings(southernVermontSeedListings, importedBusinessListings);
+
+export const basicBusinessListings = mergedBusinessListings.listings;
+
+/** Draft maker listings from the imported directory. Unclaimed and unverified. */
+export const draftMakerListings = mergedBusinessListings.draftListings;

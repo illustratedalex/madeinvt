@@ -8,10 +8,10 @@ interface ArticleCardProps {
 export function ArticleCard({ article }: ArticleCardProps) {
   return (
     <article className="overflow-hidden rounded-[26px] border border-[#e8dfc8] bg-white shadow-[0_14px_48px_rgba(31,59,47,0.1)] motion-safe:transition-all motion-safe:duration-200 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-[0_18px_55px_rgba(31,59,47,0.14)]">
-      <div className="relative h-48 overflow-hidden">
-        <img src={article.featuredImage} alt={article.title} className="h-full w-full object-cover" />
+      <div className="relative h-48 overflow-hidden bg-[#1f3b2f]">
+        {article.featuredImage ? <img src={article.featuredImage} alt={article.title} className="h-full w-full object-cover" /> : null}
         <div className="absolute left-4 top-4 rounded-full bg-(--color-cream)/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-(--color-forest-green)">
-          {article.articleType}
+          {article.status === "draft" ? "Draft" : article.articleType}
         </div>
       </div>
 
