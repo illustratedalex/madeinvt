@@ -6,6 +6,8 @@ import { SITE_NAME, SITE_TAGLINE } from "@/lib/constants";
 const exploreLinks = [
   { label: "All Makers", href: "/makers" },
   { label: "Studios", href: "/businesses" },
+  { label: "Categories", href: "/categories" },
+  { label: "Regions", href: "/regions" },
   { label: "Collections", href: "/collections" },
   { label: "Events", href: "/events" },
 ];
@@ -14,6 +16,7 @@ const learnLinks = [
   { label: "Maker Stories", href: "/guides" },
   { label: "How We Choose Makers", href: "/our-coverage" },
   { label: "Why Trust MadeInVT", href: "/why-trust-madeinvt" },
+  { label: "FAQ", href: "/faq" },
   { label: "Public Beta", href: "/updates" },
   { label: "About", href: "/about" },
 ];

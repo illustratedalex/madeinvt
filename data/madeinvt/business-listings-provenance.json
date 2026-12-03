@@ -1,0 +1,3936 @@
+[
+  {
+    "id": "business-mivt-001",
+    "slug": "simon-pearce-quechee",
+    "name": "Simon Pearce",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/way/265142903"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-002",
+    "slug": "shackletonthomas-bridgewater",
+    "name": "ShackletonThomas",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-003",
+    "slug": "darn-tough-northfield",
+    "name": "Darn Tough",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-004",
+    "slug": "king-arthur-baking-company-norwich",
+    "name": "King Arthur Baking Company",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-005",
+    "slug": "cabot-creamery-cabot",
+    "name": "Cabot Creamery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-006",
+    "slug": "vermont-teddy-bear-company-shelburne",
+    "name": "Vermont Teddy Bear Company",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-007",
+    "slug": "bennington-potters-bennington",
+    "name": "Bennington Potters",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-008",
+    "slug": "danforth-pewter-middlebury",
+    "name": "Danforth Pewter",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/6855637996"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-009",
+    "slug": "lake-champlain-chocolates-burlington",
+    "name": "Lake Champlain Chocolates",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-010",
+    "slug": "farmhouse-pottery-woodstock",
+    "name": "Farmhouse Pottery",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/way/965034896"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-011",
+    "slug": "j-k-adams-dorset",
+    "name": "J.K. Adams",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-012",
+    "slug": "andrew-pearce-bowls-hartland",
+    "name": "Andrew Pearce Bowls",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-013",
+    "slug": "copeland-furniture-bradford",
+    "name": "Copeland Furniture",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-014",
+    "slug": "lyndon-furniture-lyndonville",
+    "name": "Lyndon Furniture",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-015",
+    "slug": "vermont-farm-table-bristol",
+    "name": "Vermont Farm Table",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-016",
+    "slug": "maple-landmark-woodcraft-middlebury",
+    "name": "Maple Landmark Woodcraft",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-017",
+    "slug": "vermont-bowl-company-brattleboro",
+    "name": "Vermont Bowl Company",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-018",
+    "slug": "noyes-wood-brandon",
+    "name": "Noyes Wood",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-019",
+    "slug": "snow-farm-vineyard-woodshop-south-hero",
+    "name": "Snow Farm Vineyard Woodshop",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-020",
+    "slug": "miranda-thomas-pottery-manchester",
+    "name": "Miranda Thomas Pottery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-021",
+    "slug": "ao-glass-burlington",
+    "name": "AO Glass",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-022",
+    "slug": "tsuga-studios-burlington",
+    "name": "Tsuga Studios",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-023",
+    "slug": "burlington-glass-studio-burlington",
+    "name": "Burlington Glass Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-024",
+    "slug": "common-deer-burlington",
+    "name": "Common Deer",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/3710246225"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-025",
+    "slug": "autumn-gold-jewelry-burlington",
+    "name": "Autumn Gold Jewelry",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-026",
+    "slug": "ellenbogen-pottery-montpelier",
+    "name": "Ellenbogen Pottery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-027",
+    "slug": "orca-leather-burlington",
+    "name": "Orca Leather",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-028",
+    "slug": "vermont-glove-randolph",
+    "name": "Vermont Glove",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-029",
+    "slug": "fourbital-factory-burlington",
+    "name": "Fourbital Factory",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-030",
+    "slug": "green-mountain-spinnery-putney",
+    "name": "Green Mountain Spinnery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-031",
+    "slug": "johnson-woolen-mills-johnson",
+    "name": "Johnson Woolen Mills",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-032",
+    "slug": "anichini-tunbridge",
+    "name": "Anichini",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-033",
+    "slug": "thea-alvin-studio-bristol",
+    "name": "Thea Alvin Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-034",
+    "slug": "helen-day-art-center-artists-stowe",
+    "name": "Helen Day Art Center Artists",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-035",
+    "slug": "paul-rogers-photography-brattleboro",
+    "name": "Paul Rogers Photography",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-036",
+    "slug": "bear-cieri-photography-burlington",
+    "name": "Bear Cieri Photography",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-037",
+    "slug": "cait-bourgault-photography-jericho",
+    "name": "Cait Bourgault Photography",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-038",
+    "slug": "two-crows-printing-burlington",
+    "name": "Two Crows Printing",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-039",
+    "slug": "iskra-print-collective-brattleboro",
+    "name": "Iskra Print Collective",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-040",
+    "slug": "white-river-print-workshop-white-river-junction",
+    "name": "White River Print Workshop",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-041",
+    "slug": "shelburne-forge-shelburne",
+    "name": "Shelburne Forge",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-042",
+    "slug": "green-mountain-forge-lincoln",
+    "name": "Green Mountain Forge",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-043",
+    "slug": "north-branch-forge-montpelier",
+    "name": "North Branch Forge",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-044",
+    "slug": "chelsea-miller-knives-marlboro",
+    "name": "Chelsea Miller Knives",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-045",
+    "slug": "runamok-maple-fairfax",
+    "name": "Runamok Maple",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-046",
+    "slug": "morse-farm-maple-sugarworks-montpelier",
+    "name": "Morse Farm Maple Sugarworks",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-047",
+    "slug": "bragg-farm-sugar-house-east-montpelier",
+    "name": "Bragg Farm Sugar House",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-048",
+    "slug": "butternut-mountain-farm-morrisville",
+    "name": "Butternut Mountain Farm",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-049",
+    "slug": "nu-chocolat-burlington",
+    "name": "NU Chocolat",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-050",
+    "slug": "snowflake-chocolates-jericho",
+    "name": "Snowflake Chocolates",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/way/948433076"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-051",
+    "slug": "daily-chocolate-vergennes",
+    "name": "Daily Chocolate",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/7823863085"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-052",
+    "slug": "big-picture-farm-townshend",
+    "name": "Big Picture Farm",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-053",
+    "slug": "brio-coffeeworks-burlington",
+    "name": "Brio Coffeeworks",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-054",
+    "slug": "speeder-earl-s-coffee-burlington",
+    "name": "Speeder & Earl's Coffee",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-055",
+    "slug": "carrier-roasting-co-northfield",
+    "name": "Carrier Roasting Co.",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-056",
+    "slug": "vermont-artisan-coffee-tea-waterbury-center",
+    "name": "Vermont Artisan Coffee & Tea",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-057",
+    "slug": "big-gear-coffee-roasters-dover",
+    "name": "Big Gear Coffee Roasters",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-058",
+    "slug": "the-alchemist-stowe",
+    "name": "The Alchemist",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-059",
+    "slug": "lawson-s-finest-liquids-waitsfield",
+    "name": "Lawson's Finest Liquids",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-060",
+    "slug": "fiddlehead-brewing-company-shelburne",
+    "name": "Fiddlehead Brewing Company",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/4579695026"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-061",
+    "slug": "switchback-brewing-company-burlington",
+    "name": "Switchback Brewing Company",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-062",
+    "slug": "zero-gravity-craft-brewery-burlington",
+    "name": "Zero Gravity Craft Brewery",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/3577398778"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-063",
+    "slug": "foam-brewers-burlington",
+    "name": "Foam Brewers",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-064",
+    "slug": "caledonia-spirits-montpelier",
+    "name": "Caledonia Spirits",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/way/944863675"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-065",
+    "slug": "whistlepig-whiskey-shoreham",
+    "name": "WhistlePig Whiskey",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-066",
+    "slug": "vermont-spirits-distilling-co-quechee",
+    "name": "Vermont Spirits Distilling Co.",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-067",
+    "slug": "mad-river-distillers-burlington",
+    "name": "Mad River Distillers",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-068",
+    "slug": "smugglers-notch-distillery-jeffersonville",
+    "name": "Smugglers' Notch Distillery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-069",
+    "slug": "grafton-village-cheese-brattleboro",
+    "name": "Grafton Village Cheese",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-070",
+    "slug": "jasper-hill-farm-greensboro",
+    "name": "Jasper Hill Farm",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-071",
+    "slug": "shelburne-farms-shelburne",
+    "name": "Shelburne Farms",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-072",
+    "slug": "vermont-shepherd-putney",
+    "name": "Vermont Shepherd",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-073",
+    "slug": "vermont-soap-middlebury",
+    "name": "Vermont Soap",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-074",
+    "slug": "lunaroma-burlington",
+    "name": "Lunaroma",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-075",
+    "slug": "sunfeather-natural-soap-johnson",
+    "name": "Sunfeather Natural Soap",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-076",
+    "slug": "ursa-major-waterbury",
+    "name": "Ursa Major",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-077",
+    "slug": "vermont-candle-company-middlebury",
+    "name": "Vermont Candle Company",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-078",
+    "slug": "green-mountain-candle-stowe",
+    "name": "Green Mountain Candle",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-079",
+    "slug": "aromi-vermont-burlington",
+    "name": "Aromi Vermont",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-080",
+    "slug": "vermont-marble-granite-slate-soapstone-rutland",
+    "name": "Vermont Marble, Granite, Slate & Soapstone",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-081",
+    "slug": "snowflake-bentley-home-prints-jericho",
+    "name": "Snowflake Bentley Home Prints",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-082",
+    "slug": "vermont-weaving-supplies-home-studio-brattleboro",
+    "name": "Vermont Weaving Supplies Home Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-083",
+    "slug": "vermont-artisan-designs-brattleboro",
+    "name": "Vermont Artisan Designs",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-084",
+    "slug": "april-cornell-burlington",
+    "name": "April Cornell",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-085",
+    "slug": "bromley-brook-leather-manchester",
+    "name": "Bromley Brook Leather",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-086",
+    "slug": "vermont-violins-shelburne",
+    "name": "Vermont Violins",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-087",
+    "slug": "ellis-guitars-waitsfield",
+    "name": "Ellis Guitars",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-088",
+    "slug": "burton-snowboards-burlington",
+    "name": "Burton Snowboards",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-089",
+    "slug": "skida-burlington",
+    "name": "Skida",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-090",
+    "slug": "birdseye-richmond",
+    "name": "Birdseye",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-091",
+    "slug": "vermont-copper-londonderry",
+    "name": "Vermont Copper",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-092",
+    "slug": "stowe-craft-design-stowe",
+    "name": "Stowe Craft Design",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-093",
+    "slug": "shelburne-craft-school-makers-shelburne",
+    "name": "Shelburne Craft School Makers",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-094",
+    "slug": "twigs-and-heather-stowe",
+    "name": "Twigs and Heather",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-095",
+    "slug": "the-vermont-country-store-makers-collection-weston",
+    "name": "The Vermont Country Store Makers Collection",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-096",
+    "slug": "cold-hollow-cider-mill-waterbury-center",
+    "name": "Cold Hollow Cider Mill",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-097",
+    "slug": "shelburne-vineyard-shelburne",
+    "name": "Shelburne Vineyard",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-098",
+    "slug": "14th-star-brewing-company-st-albans",
+    "name": "14th Star Brewing Company",
+    "sources": [
+      "existing-vermont100Makers",
+      "https://www.openstreetmap.org/node/11675346790"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-099",
+    "slug": "harpoon-brewery-vermont-windsor",
+    "name": "Harpoon Brewery Vermont",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-100",
+    "slug": "bent-hill-brewery-braintree",
+    "name": "Bent Hill Brewery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-101",
+    "slug": "sallie-trout-jewelry-burlington",
+    "name": "Sallie Trout Jewelry",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-102",
+    "slug": "kate-brook-jewelry-burlington",
+    "name": "Kate Brook Jewelry",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-103",
+    "slug": "birdfolk-collective-brattleboro",
+    "name": "Birdfolk Collective",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-104",
+    "slug": "south-village-pottery-bennington",
+    "name": "South Village Pottery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-105",
+    "slug": "woodstock-woolens-woodstock",
+    "name": "Woodstock Woolens",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-106",
+    "slug": "upper-valley-quilt-studio-white-river-junction",
+    "name": "Upper Valley Quilt Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-107",
+    "slug": "monkton-blacksmith-shop-monkton",
+    "name": "Monkton Blacksmith Shop",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-108",
+    "slug": "rutland-knife-atelier-rutland",
+    "name": "Rutland Knife Atelier",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-109",
+    "slug": "bristol-soap-candle-bristol",
+    "name": "Bristol Soap & Candle",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-110",
+    "slug": "montpelier-candle-works-montpelier",
+    "name": "Montpelier Candle Works",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-111",
+    "slug": "burlington-print-house-burlington",
+    "name": "Burlington Print House",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-112",
+    "slug": "west-river-painters-studio-townshend",
+    "name": "West River Painters Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-113",
+    "slug": "northeast-kingdom-photo-works-st-johnsbury",
+    "name": "Northeast Kingdom Photo Works",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-114",
+    "slug": "champlain-furniture-studio-burlington",
+    "name": "Champlain Furniture Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-115",
+    "slug": "green-mountain-woodworks-rutland",
+    "name": "Green Mountain Woodworks",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-116",
+    "slug": "vermont-metal-arts-barre",
+    "name": "Vermont Metal Arts",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-117",
+    "slug": "champlain-cheese-studio-vergennes",
+    "name": "Champlain Cheese Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-118",
+    "slug": "maple-valley-sugarhouse-starksboro",
+    "name": "Maple Valley Sugarhouse",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-119",
+    "slug": "vermont-chocolate-atelier-burlington",
+    "name": "Vermont Chocolate Atelier",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-120",
+    "slug": "mad-river-coffee-roasters-waitsfield",
+    "name": "Mad River Coffee Roasters",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-121",
+    "slug": "upper-valley-distilling-hartford",
+    "name": "Upper Valley Distilling",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-122",
+    "slug": "riverbend-brewery-brattleboro",
+    "name": "Riverbend Brewery",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-123",
+    "slug": "mountain-strings-workshop-montpelier",
+    "name": "Mountain Strings Workshop",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-124",
+    "slug": "hearth-pine-home-goods-manchester",
+    "name": "Hearth & Pine Home Goods",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-125",
+    "slug": "stone-house-ceramics-putney",
+    "name": "Stone House Ceramics",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-126",
+    "slug": "green-river-jewelry-studio-brattleboro",
+    "name": "Green River Jewelry Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-127",
+    "slug": "maple-hill-leather-studio-woodstock",
+    "name": "Maple Hill Leather Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-128",
+    "slug": "north-woods-toy-studio-montpelier",
+    "name": "North Woods Toy Studio",
+    "sources": [
+      "existing-vermont100Makers"
+    ],
+    "existing_seed": true,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-129",
+    "slug": "bur-oak-studio-orange",
+    "name": "Bur Oak Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/bur-oak-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-130",
+    "slug": "dyakcraft-llc-chester",
+    "name": "DyakCraft LLC",
+    "sources": [
+      "https://www.vermontcrafts.com/dyak-craft-llc/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-131",
+    "slug": "melle-finelli-jewelry-randolph",
+    "name": "Melle Finelli Jewelry",
+    "sources": [
+      "https://www.vermontcrafts.com/melle-finelli-jewelry/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-132",
+    "slug": "metals-and-petals-waitsfield",
+    "name": "Metals and Petals",
+    "sources": [
+      "https://www.vermontcrafts.com/metals-and-petals/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-133",
+    "slug": "scot-keefe-hinesburg",
+    "name": "Scot Keefe",
+    "sources": [
+      "https://www.vermontcrafts.com/scot-keefe/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-134",
+    "slug": "jolynn-santiago-jewelry-charlotte",
+    "name": "Jolynn Santiago Jewelry",
+    "sources": [
+      "https://www.vermontcrafts.com/jolynn-santiago-jewelry/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-135",
+    "slug": "lucian-avery-blacksmith-hardwick",
+    "name": "Lucian Avery \u2013 Blacksmith",
+    "sources": [
+      "https://www.vermontcrafts.com/lucian-avery-blacksmith/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-136",
+    "slug": "fine-threads-middlesex",
+    "name": "Fine Threads",
+    "sources": [
+      "https://www.vermontcrafts.com/fine-threads/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-137",
+    "slug": "landia-hill-studio-springfield",
+    "name": "Landia Hill Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/landia-hill-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-138",
+    "slug": "positive-purls-elmore",
+    "name": "Positive Purls",
+    "sources": [
+      "https://www.vermontcrafts.com/positive-purls/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-139",
+    "slug": "spare-thread-studio-dummerston",
+    "name": "Spare Thread Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/spare-thread-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-140",
+    "slug": "blue-heron-art-studio-st-albans",
+    "name": "Blue Heron Art Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/blue-heron-art-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-141",
+    "slug": "borealis-studios-devin-burgess-greensboro",
+    "name": "Borealis Studios \u2013 Devin Burgess",
+    "sources": [
+      "https://www.vermontcrafts.com/borealis-studios-devin-burgess/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-142",
+    "slug": "cq-glassworks-bristol",
+    "name": "CQ Glassworks",
+    "sources": [
+      "https://www.vermontcrafts.com/cq-glassworks/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-143",
+    "slug": "dellamano-glassware-bellows-falls",
+    "name": "Dellamano Glassware",
+    "sources": [
+      "https://www.vermontcrafts.com/dellamano-glassware/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-144",
+    "slug": "my-earthwork-morrisville",
+    "name": "My Earthwork",
+    "sources": [
+      "https://www.vermontcrafts.com/my-earthwork/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-145",
+    "slug": "art-on-main-bristol",
+    "name": "Art on Main",
+    "sources": [
+      "https://www.vermontcrafts.com/art-on-main/",
+      "https://www.openstreetmap.org/node/9143546043"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-146",
+    "slug": "center-for-arts-learning-montpelier",
+    "name": "Center for Arts & Learning",
+    "sources": [
+      "https://www.vermontcrafts.com/center-for-arts-learning/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-147",
+    "slug": "i-love-art-space-west-dover",
+    "name": "I Love Art Space",
+    "sources": [
+      "https://www.vermontcrafts.com/i-love-art-space/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-148",
+    "slug": "river-arts-morrisville",
+    "name": "River Arts",
+    "sources": [
+      "https://www.vermontcrafts.com/river-arts/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-149",
+    "slug": "river-artisans-cooperative-bellows-falls",
+    "name": "River Artisans Cooperative",
+    "sources": [
+      "https://www.vermontcrafts.com/river-artisans-cooperative/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-150",
+    "slug": "true-water-gallery-ripton",
+    "name": "True Water Gallery",
+    "sources": [
+      "https://www.vermontcrafts.com/true-water-gallery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-151",
+    "slug": "ornaglyphology-bellows-falls",
+    "name": "Ornaglyphology",
+    "sources": [
+      "https://www.vermontcrafts.com/ornaglyphology/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-152",
+    "slug": "mad-river-valley-arts-waitsfield",
+    "name": "Mad River Valley Arts",
+    "sources": [
+      "https://www.vermontcrafts.com/mad-river-valley-arts/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-153",
+    "slug": "vermont-gallery-of-folk-art-brandon",
+    "name": "Vermont Gallery of Folk Art",
+    "sources": [
+      "https://www.vermontcrafts.com/vermont-gallery-of-folk-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-154",
+    "slug": "amanda-ann-palmer-white-river-junction",
+    "name": "Amanda Ann Palmer",
+    "sources": [
+      "https://www.vermontcrafts.com/amanda-ann-palmer/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-155",
+    "slug": "amy-hook-therrien-art-white-river-junction",
+    "name": "Amy Hook-Therrien Art",
+    "sources": [
+      "https://www.vermontcrafts.com/amy-hook-therrien-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-156",
+    "slug": "aysha-peltz-pottery-whitingham",
+    "name": "Aysha Peltz Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/aysha-peltz-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-157",
+    "slug": "beth-russell-campo-barre",
+    "name": "Beth Russell Campo",
+    "sources": [
+      "https://www.vermontcrafts.com/beth-russell-campo/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-158",
+    "slug": "chris-selin-art-south-burlington",
+    "name": "Chris Selin Art",
+    "sources": [
+      "https://www.vermontcrafts.com/chris-selin-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-159",
+    "slug": "covey-road-studio-underhill",
+    "name": "Covey Road Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/nancy-chapman-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-160",
+    "slug": "cristal-s-studio-springfield",
+    "name": "Cristal\u2019s Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/cristals-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-161",
+    "slug": "doris-ingram-weston",
+    "name": "Doris Ingram",
+    "sources": [
+      "https://www.vermontcrafts.com/doris-ingram/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-162",
+    "slug": "du-pottery-underhill",
+    "name": "du Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/du-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-163",
+    "slug": "elizabeth-chapek-underhill",
+    "name": "Elizabeth Chapek",
+    "sources": [
+      "https://www.vermontcrafts.com/elizabeth-chapek/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-164",
+    "slug": "first-house-pottery-llc-underhill",
+    "name": "First House Pottery LLC",
+    "sources": [
+      "https://www.vermontcrafts.com/first-house-pottery-llc/",
+      "https://www.openstreetmap.org/node/13958199649"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-165",
+    "slug": "flint-brook-pottery-worcester",
+    "name": "Flint Brook Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/flint-brook-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-166",
+    "slug": "glen-coburn-hutcheson-montpelier",
+    "name": "Glen Coburn Hutcheson",
+    "sources": [
+      "https://www.vermontcrafts.com/glen-coburn-hutcheson/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-167",
+    "slug": "green-house-pottery-montpelier",
+    "name": "Green House Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/green-house-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-168",
+    "slug": "hatch-nest-studio-essex-junction",
+    "name": "Hatch + Nest Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/hatch-nest-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-169",
+    "slug": "janet-macleod-east-montpelier",
+    "name": "Janet MacLeod",
+    "sources": [
+      "https://www.vermontcrafts.com/janet-macleod/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-170",
+    "slug": "katherine-coons-lyndonville",
+    "name": "Katherine Coons",
+    "sources": [
+      "https://www.vermontcrafts.com/katherine-coons/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-171",
+    "slug": "l-koehler-pottery-plainfield",
+    "name": "L. Koehler Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/l-koehler-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-172",
+    "slug": "laurel-waters-art-richmond",
+    "name": "Laurel Waters Art",
+    "sources": [
+      "https://www.vermontcrafts.com/laurel-waters-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-173",
+    "slug": "linda-blackerby-art-essex-junction",
+    "name": "Linda Blackerby Art",
+    "sources": [
+      "https://www.vermontcrafts.com/linda-blackerby-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-174",
+    "slug": "loida-alvarez-moretown",
+    "name": "Loida Alvarez",
+    "sources": [
+      "https://www.vermontcrafts.com/loida-alvarez/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-175",
+    "slug": "lori-hinrichsen-lyndonville",
+    "name": "Lori Hinrichsen",
+    "sources": [
+      "https://www.vermontcrafts.com/lori-hinrichsen/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-176",
+    "slug": "live-edge-creations-jericho",
+    "name": "Live Edge Creations",
+    "sources": [
+      "https://www.vermontcrafts.com/live-edge-creations/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-177",
+    "slug": "lynn-furno-artist-hinesburg",
+    "name": "Lynn Furno Artist",
+    "sources": [
+      "https://www.vermontcrafts.com/lynn-furno-artist/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-178",
+    "slug": "macy-moulton-printmaking-waitsfield",
+    "name": "Macy Moulton Printmaking",
+    "sources": [
+      "https://www.vermontcrafts.com/macy-moulton-printmaking/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-179",
+    "slug": "mf-carter-pottery-essex-junction",
+    "name": "MF Carter Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/mf-carter-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-180",
+    "slug": "the-mint-rutland",
+    "name": "The Mint",
+    "sources": [
+      "https://www.vermontcrafts.com/the-mint/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-181",
+    "slug": "navelos-woods-studio-brookfield",
+    "name": "Navelos Woods Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/navelos-woods-studio/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-182",
+    "slug": "the-ordinarie-charlotte",
+    "name": "The Ordinarie",
+    "sources": [
+      "https://www.vermontcrafts.com/the-ordinarie/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-183",
+    "slug": "paintings-by-linda-watterson-bennington",
+    "name": "Paintings by Linda Watterson",
+    "sources": [
+      "https://www.vermontcrafts.com/paintings-by-linda-watterson/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-184",
+    "slug": "patricia-darling-dean-artworks-cavendish",
+    "name": "Patricia Darling Dean Artworks",
+    "sources": [
+      "https://www.vermontcrafts.com/patricia-darling-dean-artworks/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-185",
+    "slug": "peggy-du-pont-montpelier",
+    "name": "Peggy du Pont",
+    "sources": [
+      "https://www.vermontcrafts.com/peggy-du-pont/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-186",
+    "slug": "peggy-watson-montpelier",
+    "name": "Peggy Watson",
+    "sources": [
+      "https://www.vermontcrafts.com/peggy-a-watson/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-187",
+    "slug": "raven-ridge-arts-west-burke",
+    "name": "Raven Ridge Arts",
+    "sources": [
+      "https://www.vermontcrafts.com/raven-ridge-arts/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-188",
+    "slug": "richard-cofrancesco-photography-springfield",
+    "name": "Richard Cofrancesco Photography",
+    "sources": [
+      "https://www.vermontcrafts.com/richard-cofrancesco-photography/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-189",
+    "slug": "rosamond-orford-norwich",
+    "name": "Rosamond Orford",
+    "sources": [
+      "https://www.vermontcrafts.com/rosamond-orford/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-190",
+    "slug": "snake-mountain-turnery-bridport",
+    "name": "Snake Mountain Turnery",
+    "sources": [
+      "https://www.vermontcrafts.com/snake-mountain/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-191",
+    "slug": "stanton-sears-art-danby",
+    "name": "Stanton Sears Art",
+    "sources": [
+      "https://www.vermontcrafts.com/stanton-sears-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-192",
+    "slug": "stone-stack-pottery-burlington",
+    "name": "Stone Stack Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/stone-stack-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-193",
+    "slug": "the-sunshine-studio-johnson",
+    "name": "The Sunshine Studio",
+    "sources": [
+      "https://www.vermontcrafts.com/the-sunshine-studio-2/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-194",
+    "slug": "tom-wright-charlotte",
+    "name": "Tom Wright",
+    "sources": [
+      "https://www.vermontcrafts.com/tom-wright/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-195",
+    "slug": "uphill-pottery-hardwick",
+    "name": "Uphill Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/uphill-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-196",
+    "slug": "verum-sui-jewelry-llc-bethel",
+    "name": "Verum Sui Jewelry, LLC",
+    "sources": [
+      "https://www.vermontcrafts.com/verum-sui-jewelry-llc/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-197",
+    "slug": "russ-hurlburt-photography-ludlow",
+    "name": "Russ Hurlburt Photography",
+    "sources": [
+      "https://www.vermontcrafts.com/russ-hurlburt-photography/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-198",
+    "slug": "josh-axelrod-photography-roxbury",
+    "name": "Josh Axelrod Photography",
+    "sources": [
+      "https://www.vermontcrafts.com/josh-axelrod-photography/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-199",
+    "slug": "luke-iannuzzi-pottery-warren",
+    "name": "Luke Iannuzzi Pottery",
+    "sources": [
+      "https://www.vermontcrafts.com/luke-iannuzzi-pottery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-200",
+    "slug": "marcie-scudder-studios-stowe",
+    "name": "Marcie Scudder Studios",
+    "sources": [
+      "https://www.vermontcrafts.com/marcie-scudder-studios/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-201",
+    "slug": "sally-stetson-design-morrisville",
+    "name": "Sally Stetson Design",
+    "sources": [
+      "https://www.vermontcrafts.com/sally-stetson-design/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-202",
+    "slug": "utiger-fine-art-peru",
+    "name": "Utiger Fine Art",
+    "sources": [
+      "https://www.vermontcrafts.com/utiger-fine-art/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-203",
+    "slug": "sugar-house-jewelry-jericho",
+    "name": "Sugar House Jewelry",
+    "sources": [
+      "https://www.vermontcrafts.com/sugarhouse-jewelry/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-204",
+    "slug": "nature-s-turn-shrewsbury",
+    "name": "Nature\u2019s Turn",
+    "sources": [
+      "https://www.vermontcrafts.com/natures-turn/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-205",
+    "slug": "merwin-gallery-castleton",
+    "name": "Merwin Gallery",
+    "sources": [
+      "https://www.vermontcrafts.com/merwin-gallery/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-206",
+    "slug": "robert-mcbride-bellows-falls",
+    "name": "Robert McBride",
+    "sources": [
+      "https://www.vermontcrafts.com/robert-mcbride/"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-207",
+    "slug": "r-john-wright-dolls-inc-bennington",
+    "name": "R John Wright Dolls Inc",
+    "sources": [
+      "https://www.openstreetmap.org/node/356554125"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-208",
+    "slug": "unicorn-woodstock",
+    "name": "Unicorn",
+    "sources": [
+      "https://www.openstreetmap.org/node/1329948507"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-209",
+    "slug": "practical-magick-essex-junction",
+    "name": "Practical Magick",
+    "sources": [
+      "https://www.openstreetmap.org/node/1607878392"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-210",
+    "slug": "yankee-pride-essex-junction",
+    "name": "Yankee Pride",
+    "sources": [
+      "https://www.openstreetmap.org/node/1666520755"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-211",
+    "slug": "vermont-country-store-bellows-falls",
+    "name": "Vermont Country Store",
+    "sources": [
+      "https://www.openstreetmap.org/node/2004046121"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-212",
+    "slug": "the-furniture-barn-east-montpelier",
+    "name": "The Furniture Barn",
+    "sources": [
+      "https://www.openstreetmap.org/node/2532540244"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-213",
+    "slug": "a-stitch-in-time-montpelier",
+    "name": "A Stitch in Time",
+    "sources": [
+      "https://www.openstreetmap.org/node/2698405105"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-214",
+    "slug": "citizen-cider-burlington",
+    "name": "Citizen Cider",
+    "sources": [
+      "https://www.openstreetmap.org/node/2876532711"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-215",
+    "slug": "shelburne-museum-store-shelburne",
+    "name": "Shelburne Museum Store",
+    "sources": [
+      "https://www.openstreetmap.org/node/3124836902"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-216",
+    "slug": "four-quarters-brewing-winooski",
+    "name": "Four Quarters Brewing",
+    "sources": [
+      "https://www.openstreetmap.org/node/3238415592",
+      "https://www.openstreetmap.org/way/552701863",
+      "https://www.openstreetmap.org/way/1082564637"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-217",
+    "slug": "full-circle-winooski",
+    "name": "Full Circle",
+    "sources": [
+      "https://www.openstreetmap.org/node/3247894514"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-218",
+    "slug": "saint-johnsbury-distillery-st-johnsbury",
+    "name": "Saint Johnsbury Distillery",
+    "sources": [
+      "https://www.openstreetmap.org/node/3248016550"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-219",
+    "slug": "alchemy-jewelry-arts-burlington",
+    "name": "Alchemy Jewelry Arts",
+    "sources": [
+      "https://www.openstreetmap.org/node/3394691786"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-220",
+    "slug": "perrywinkle-s-burlington",
+    "name": "Perrywinkle's",
+    "sources": [
+      "https://www.openstreetmap.org/node/3397165365"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-221",
+    "slug": "wingspan-painting-studio-burlington",
+    "name": "Wingspan Painting Studio",
+    "sources": [
+      "https://www.openstreetmap.org/node/3420409638"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-222",
+    "slug": "the-old-red-mill-jericho",
+    "name": "The Old Red Mill",
+    "sources": [
+      "https://www.openstreetmap.org/node/4266795636"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-223",
+    "slug": "northeast-kingdom-artisans-guild-st-johnsbury",
+    "name": "Northeast Kingdom Artisans Guild",
+    "sources": [
+      "https://www.openstreetmap.org/node/4382437327"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-224",
+    "slug": "dropin-brewing-middlebury",
+    "name": "DropIn Brewing",
+    "sources": [
+      "https://www.openstreetmap.org/node/4541994409"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-225",
+    "slug": "martin-s-coins-jewelry-south-burlington",
+    "name": "Martin's Coins & Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/node/4683104256"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-226",
+    "slug": "golden-hour-winooski",
+    "name": "Golden Hour",
+    "sources": [
+      "https://www.openstreetmap.org/node/4787215841"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-227",
+    "slug": "stone-corral-brewery-richmond",
+    "name": "Stone Corral Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/node/4844329839"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-228",
+    "slug": "vermont-100-store-waterbury-center",
+    "name": "Vermont 100 Store",
+    "sources": [
+      "https://www.openstreetmap.org/node/4870507446"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-229",
+    "slug": "cabot-annex-waterbury-center",
+    "name": "Cabot Annex",
+    "sources": [
+      "https://www.openstreetmap.org/node/4870507448"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-230",
+    "slug": "lake-champlain-chocolates-waterbury-center",
+    "name": "Lake Champlain Chocolates",
+    "sources": [
+      "https://www.openstreetmap.org/node/4870507450"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-231",
+    "slug": "hidden-springs-maple-putney",
+    "name": "Hidden Springs Maple",
+    "sources": [
+      "https://www.openstreetmap.org/node/5312344575"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-232",
+    "slug": "red-wagon-plants-hinesburg",
+    "name": "Red Wagon Plants",
+    "sources": [
+      "https://www.openstreetmap.org/node/5645975990"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-233",
+    "slug": "norwich-knits-norwich",
+    "name": "Norwich Knits",
+    "sources": [
+      "https://www.openstreetmap.org/node/5762592343"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-234",
+    "slug": "dwyer-floor-covering-west-dover",
+    "name": "Dwyer Floor Covering",
+    "sources": [
+      "https://www.openstreetmap.org/node/5798524643"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-235",
+    "slug": "ten-bends-beer-hyde-park",
+    "name": "Ten Bends Beer",
+    "sources": [
+      "https://www.openstreetmap.org/node/5864337940"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-236",
+    "slug": "kerber-farms-lumber-co-guilford",
+    "name": "Kerber Farms Lumber Co",
+    "sources": [
+      "https://www.openstreetmap.org/node/5992519701"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-237",
+    "slug": "michaels-south-burlington",
+    "name": "Michaels",
+    "sources": [
+      "https://www.openstreetmap.org/node/6290199625"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-238",
+    "slug": "emeraldrose-gifts-bristol",
+    "name": "Emeraldrose Gifts",
+    "sources": [
+      "https://www.openstreetmap.org/node/6381948014"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-239",
+    "slug": "sweet-cecily-middlebury",
+    "name": "Sweet Cecily",
+    "sources": [
+      "https://www.openstreetmap.org/node/6855637995"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-240",
+    "slug": "vermont-coin-and-jewelry-south-burlington",
+    "name": "Vermont Coin and Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/node/6909880196"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-241",
+    "slug": "snowflake-chocolates-south-burlington",
+    "name": "Snowflake Chocolates",
+    "sources": [
+      "https://www.openstreetmap.org/node/6909880197"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-242",
+    "slug": "runamok-maple-syrup-fairfax",
+    "name": "Runamok Maple Syrup",
+    "sources": [
+      "https://www.openstreetmap.org/node/6958866408"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-243",
+    "slug": "little-istanbul-white-river-junction",
+    "name": "Little Istanbul",
+    "sources": [
+      "https://www.openstreetmap.org/node/7055608814"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-244",
+    "slug": "vermont-coffee-company-middlebury",
+    "name": "Vermont Coffee Company",
+    "sources": [
+      "https://www.openstreetmap.org/node/7206824580"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-245",
+    "slug": "vermont-salvage-white-river-junction",
+    "name": "Vermont Salvage",
+    "sources": [
+      "https://www.openstreetmap.org/node/7221569149"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-246",
+    "slug": "steven-thomas-inc-white-river-junction",
+    "name": "Steven Thomas, Inc.",
+    "sources": [
+      "https://www.openstreetmap.org/node/7221569153"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-247",
+    "slug": "the-uncommon-home-white-river-junction",
+    "name": "The Uncommon Home",
+    "sources": [
+      "https://www.openstreetmap.org/node/7221569156"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-248",
+    "slug": "two-rivers-printmaking-studio-white-river-junction",
+    "name": "Two Rivers Printmaking Studio",
+    "sources": [
+      "https://www.openstreetmap.org/node/7487738149"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-249",
+    "slug": "great-northern-liquidation-springfield",
+    "name": "Great Northern Liquidation",
+    "sources": [
+      "https://www.openstreetmap.org/node/7496429548"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-250",
+    "slug": "my-best-friend-s-gifts-and-glass-montpelier",
+    "name": "My Best Friend's Gifts and Glass",
+    "sources": [
+      "https://www.openstreetmap.org/node/7737455748"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-251",
+    "slug": "artisans-hand-montpelier",
+    "name": "Artisans Hand",
+    "sources": [
+      "https://www.openstreetmap.org/node/7737479982"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-252",
+    "slug": "katie-s-jewels-montpelier",
+    "name": "Katie's Jewels",
+    "sources": [
+      "https://www.openstreetmap.org/node/7737512497"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-253",
+    "slug": "capital-stationers-inc-montpelier",
+    "name": "Capital Stationers Inc.",
+    "sources": [
+      "https://www.openstreetmap.org/node/7737530618"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-254",
+    "slug": "whimsy-vermont-barre",
+    "name": "Whimsy Vermont",
+    "sources": [
+      "https://www.openstreetmap.org/node/7766392590"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-255",
+    "slug": "richard-j-wobby-jewelers-barre",
+    "name": "Richard J Wobby Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/node/7766397394"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-256",
+    "slug": "goodfellows-jewelers-barre",
+    "name": "Goodfellows Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/node/7770555574"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-257",
+    "slug": "vermont-s-own-products-middlebury",
+    "name": "Vermont's Own Products",
+    "sources": [
+      "https://www.openstreetmap.org/node/7815437909"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-258",
+    "slug": "autumn-gold-middlebury",
+    "name": "Autumn Gold",
+    "sources": [
+      "https://www.openstreetmap.org/node/7815483796"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-259",
+    "slug": "deirdre-donnelly-jewelry-art-quechee",
+    "name": "Deirdre Donnelly Jewelry Art",
+    "sources": [
+      "https://www.openstreetmap.org/node/8072103211"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-260",
+    "slug": "browns-floormasters-wilder",
+    "name": "Browns Floormasters",
+    "sources": [
+      "https://www.openstreetmap.org/node/8336995779"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-261",
+    "slug": "zinnia-burlington",
+    "name": "Zinnia",
+    "sources": [
+      "https://www.openstreetmap.org/node/8858936493"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-262",
+    "slug": "public-vintage-burlington",
+    "name": "Public Vintage",
+    "sources": [
+      "https://www.openstreetmap.org/node/8873780673"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-263",
+    "slug": "new-moon-burlington",
+    "name": "New Moon",
+    "sources": [
+      "https://www.openstreetmap.org/node/8875731319"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-264",
+    "slug": "flora-fauna-burlington",
+    "name": "Flora & Fauna",
+    "sources": [
+      "https://www.openstreetmap.org/node/8880727000"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-265",
+    "slug": "karlise-fine-jewelers-burlington",
+    "name": "Karlise Fine Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/node/8880727001"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-266",
+    "slug": "designers-circle-vintage-jewelers-burlington",
+    "name": "Designers\u2019 Circle & Vintage Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/node/8884009641"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-267",
+    "slug": "tick-tock-jewelers-burlington",
+    "name": "Tick Tock Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/node/8896082442"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-268",
+    "slug": "tradewinds-burlington",
+    "name": "Tradewinds",
+    "sources": [
+      "https://www.openstreetmap.org/node/8896082453"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-269",
+    "slug": "lippa-s-burlington",
+    "name": "Lippa's",
+    "sources": [
+      "https://www.openstreetmap.org/node/8896082455"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-270",
+    "slug": "gerald-k-stoner-sculptures-at-underhill-ironworks-underhill",
+    "name": "Gerald K Stoner Sculptures at Underhill Ironworks",
+    "sources": [
+      "https://www.openstreetmap.org/node/8926868435"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-271",
+    "slug": "barset-upholstery-sunderland",
+    "name": "Barset Upholstery",
+    "sources": [
+      "https://www.openstreetmap.org/node/8961559944"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-272",
+    "slug": "johnny-hinrichs-stained-glass-sunderland",
+    "name": "Johnny Hinrichs Stained Glass",
+    "sources": [
+      "https://www.openstreetmap.org/node/8961559956"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-273",
+    "slug": "danforth-pewter-woodstock",
+    "name": "Danforth Pewter",
+    "sources": [
+      "https://www.openstreetmap.org/node/8978847951"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-274",
+    "slug": "studio-space-vermont-williston",
+    "name": "Studio Space Vermont",
+    "sources": [
+      "https://www.openstreetmap.org/node/8988065525"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-275",
+    "slug": "weston-village-store-weston",
+    "name": "Weston Village Store",
+    "sources": [
+      "https://www.openstreetmap.org/node/8994608174"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-276",
+    "slug": "chapman-s-general-fairlee",
+    "name": "Chapman\u2019s General",
+    "sources": [
+      "https://www.openstreetmap.org/node/9049496403"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-277",
+    "slug": "smugglers-notch-distillery-manchester-center",
+    "name": "Smugglers' Notch Distillery",
+    "sources": [
+      "https://www.openstreetmap.org/node/9121247085"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-278",
+    "slug": "long-ago-far-away-jewelry-and-art-manchester-center",
+    "name": "Long Ago & Far Away Jewelry and Art",
+    "sources": [
+      "https://www.openstreetmap.org/node/9125290272"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-279",
+    "slug": "long-trail-brewing-company-bridgewater",
+    "name": "Long Trail Brewing Company",
+    "sources": [
+      "https://www.openstreetmap.org/node/9328645623"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-280",
+    "slug": "the-studio-store-johnson",
+    "name": "The Studio Store",
+    "sources": [
+      "https://www.openstreetmap.org/node/9518449093"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-281",
+    "slug": "farmhouse-chocolates-bristol",
+    "name": "Farmhouse Chocolates",
+    "sources": [
+      "https://www.openstreetmap.org/node/9575929724"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-282",
+    "slug": "n-t-ferro-woodstock",
+    "name": "N T Ferro",
+    "sources": [
+      "https://www.openstreetmap.org/node/9588050063"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-283",
+    "slug": "deidre-donnelly-jewelry-woodstock",
+    "name": "Deidre Donnelly Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/node/9588050065"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-284",
+    "slug": "frog-hollow-burlington",
+    "name": "Frog Hollow",
+    "sources": [
+      "https://www.openstreetmap.org/node/9678751040"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-285",
+    "slug": "golden-hour-burlington",
+    "name": "Golden Hour",
+    "sources": [
+      "https://www.openstreetmap.org/node/9678751046"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-286",
+    "slug": "little-istanbul-burlington",
+    "name": "Little Istanbul",
+    "sources": [
+      "https://www.openstreetmap.org/node/9678751048"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-287",
+    "slug": "once-upon-a-time-toys-stowe",
+    "name": "Once Upon A Time Toys",
+    "sources": [
+      "https://www.openstreetmap.org/node/9703158454"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-288",
+    "slug": "ladybug-creative-burlington",
+    "name": "Ladybug Creative",
+    "sources": [
+      "https://www.openstreetmap.org/node/9854854440"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-289",
+    "slug": "global-pathways-burlington",
+    "name": "Global Pathways",
+    "sources": [
+      "https://www.openstreetmap.org/node/10203069386"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-290",
+    "slug": "von-bargen-s-burlington",
+    "name": "Von Bargen's",
+    "sources": [
+      "https://www.openstreetmap.org/node/10203149553"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-291",
+    "slug": "smart-home-furnishings-essex-junction",
+    "name": "Smart Home Furnishings",
+    "sources": [
+      "https://www.openstreetmap.org/node/10313387163"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-292",
+    "slug": "shannon-s-fine-jewelry-essex-junction",
+    "name": "Shannon's Fine Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/node/10313409422"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-293",
+    "slug": "bevo-colchester",
+    "name": "Bevo",
+    "sources": [
+      "https://www.openstreetmap.org/node/10552969497"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-294",
+    "slug": "farm-road-brewing-bennington",
+    "name": "Farm Road Brewing",
+    "sources": [
+      "https://www.openstreetmap.org/node/10695593700"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-295",
+    "slug": "village-garage-distillery-bennington",
+    "name": "Village Garage Distillery",
+    "sources": [
+      "https://www.openstreetmap.org/node/10695614704"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-296",
+    "slug": "harvest-brewing-bennington",
+    "name": "Harvest Brewing",
+    "sources": [
+      "https://www.openstreetmap.org/node/10695624598"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-297",
+    "slug": "must-love-yarn-shelburne",
+    "name": "Must Love Yarn",
+    "sources": [
+      "https://www.openstreetmap.org/node/11234896933"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-298",
+    "slug": "vermont-beer-makers-springfield",
+    "name": "Vermont Beer Makers",
+    "sources": [
+      "https://www.openstreetmap.org/node/11377128342"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-299",
+    "slug": "wallgoldfinger-furniture-northfield",
+    "name": "WallGoldfinger Furniture",
+    "sources": [
+      "https://www.openstreetmap.org/node/11380096154"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-300",
+    "slug": "aaron-s-barre",
+    "name": "Aaron's",
+    "sources": [
+      "https://www.openstreetmap.org/node/11737987496"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-301",
+    "slug": "the-alchemist-stowe-stowe",
+    "name": "The Alchemist Stowe",
+    "sources": [
+      "https://www.openstreetmap.org/node/11800423134"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-302",
+    "slug": "p-r-lumber-wolcott",
+    "name": "P & R Lumber",
+    "sources": [
+      "https://www.openstreetmap.org/node/12146928054"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-303",
+    "slug": "architectural-salvage-warehouse-mason-brothers-essex-junction",
+    "name": "Architectural Salvage Warehouse (Mason Brothers)",
+    "sources": [
+      "https://www.openstreetmap.org/node/12184492963"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-304",
+    "slug": "jay-mechanical-essex-junction",
+    "name": "Jay Mechanical",
+    "sources": [
+      "https://www.openstreetmap.org/node/12184492965"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-305",
+    "slug": "maple-leaf-carpet-tile-cleaning-shelburne",
+    "name": "Maple Leaf Carpet & Tile Cleaning",
+    "sources": [
+      "https://www.openstreetmap.org/node/12348855757"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-306",
+    "slug": "craft-nook-cambridge",
+    "name": "Craft Nook",
+    "sources": [
+      "https://www.openstreetmap.org/node/12377044946"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-307",
+    "slug": "good-measure-pub-brewery-northfield",
+    "name": "Good Measure Pub & Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/node/12560474403"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-308",
+    "slug": "chrismorse-net-middlebury",
+    "name": "Chrismorse.NET",
+    "sources": [
+      "https://www.openstreetmap.org/node/12656753813"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-309",
+    "slug": "fiddlehead-at-four-corners-bennington",
+    "name": "Fiddlehead at Four Corners",
+    "sources": [
+      "https://www.openstreetmap.org/node/13199929474"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-310",
+    "slug": "vermont-teddy-bear-burlington",
+    "name": "Vermont Teddy Bear",
+    "sources": [
+      "https://www.openstreetmap.org/node/13204091984"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-311",
+    "slug": "daydream-art-supply-burlington",
+    "name": "Daydream Art Supply",
+    "sources": [
+      "https://www.openstreetmap.org/node/13239565244"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-312",
+    "slug": "northeast-fiber-arts-center-williston",
+    "name": "Northeast Fiber Arts Center",
+    "sources": [
+      "https://www.openstreetmap.org/node/13247162816"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-313",
+    "slug": "notion-fabric-craft-montpelier",
+    "name": "Notion Fabric & Craft",
+    "sources": [
+      "https://www.openstreetmap.org/node/13430722235"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-314",
+    "slug": "cool-jewels-montpelier",
+    "name": "Cool Jewels",
+    "sources": [
+      "https://www.openstreetmap.org/node/13430815416"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-315",
+    "slug": "vermont-door-company-barre",
+    "name": "Vermont Door Company",
+    "sources": [
+      "https://www.openstreetmap.org/node/13823515670"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-316",
+    "slug": "wizard-tech-burlington",
+    "name": "Wizard Tech",
+    "sources": [
+      "https://www.openstreetmap.org/node/14003094135"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-317",
+    "slug": "home-garden-vermont-burlington",
+    "name": "Home & Garden Vermont",
+    "sources": [
+      "https://www.openstreetmap.org/way/97337390"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-318",
+    "slug": "chalet-life-stowe",
+    "name": "Chalet Life",
+    "sources": [
+      "https://www.openstreetmap.org/way/160843435"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-319",
+    "slug": "quechee-gorge-gifts-sportswear-quechee",
+    "name": "Quechee Gorge Gifts & Sportswear",
+    "sources": [
+      "https://www.openstreetmap.org/way/165664542"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-320",
+    "slug": "mc-wayne-jewelers-manchester-center",
+    "name": "Mc Wayne Jewelers",
+    "sources": [
+      "https://www.openstreetmap.org/way/175726716"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-321",
+    "slug": "burlington-beer-company-burlington",
+    "name": "Burlington Beer Company",
+    "sources": [
+      "https://www.openstreetmap.org/way/201649400"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-322",
+    "slug": "citizen-cider-warehouse-burlington",
+    "name": "Citizen Cider Warehouse",
+    "sources": [
+      "https://www.openstreetmap.org/way/201649910"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-323",
+    "slug": "hill-farmstead-brewery-greensboro",
+    "name": "Hill Farmstead Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/way/228213946"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-324",
+    "slug": "michaels-rutland",
+    "name": "Michaels",
+    "sources": [
+      "https://www.openstreetmap.org/way/233436047"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-325",
+    "slug": "north-branch-vineyards-montpelier",
+    "name": "North Branch Vineyards",
+    "sources": [
+      "https://www.openstreetmap.org/way/249842231"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-326",
+    "slug": "free-range-builders-montpelier",
+    "name": "Free Range Builders",
+    "sources": [
+      "https://www.openstreetmap.org/way/250704368"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-327",
+    "slug": "switchback-brewery-burlington",
+    "name": "Switchback Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/way/283829386"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-328",
+    "slug": "davidson-pottery-studio-norwich",
+    "name": "Davidson Pottery Studio",
+    "sources": [
+      "https://www.openstreetmap.org/way/295951348"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-329",
+    "slug": "blood-s-catering-party-rentals-white-river-junction",
+    "name": "Blood's Catering & Party Rentals",
+    "sources": [
+      "https://www.openstreetmap.org/way/307249340"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-330",
+    "slug": "wood-and-wood-sign-systems-waitsfield",
+    "name": "Wood and Wood Sign Systems",
+    "sources": [
+      "https://www.openstreetmap.org/way/324539850"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-331",
+    "slug": "queen-city-brewery-burlington",
+    "name": "Queen City Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/way/332355513"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-332",
+    "slug": "larry-s-tree-farm-christmas-shop-fairfield",
+    "name": "Larry's Tree Farm Christmas Shop",
+    "sources": [
+      "https://www.openstreetmap.org/way/337499796"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-333",
+    "slug": "madison-brewing-co-bennington",
+    "name": "Madison Brewing Co.",
+    "sources": [
+      "https://www.openstreetmap.org/way/360042451"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-334",
+    "slug": "desabrais-glass-middlebury",
+    "name": "Desabrais Glass",
+    "sources": [
+      "https://www.openstreetmap.org/way/376913837"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-335",
+    "slug": "woodware-middlebury",
+    "name": "Woodware",
+    "sources": [
+      "https://www.openstreetmap.org/way/376918016"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-336",
+    "slug": "ashley-homestore-colchester",
+    "name": "Ashley HomeStore",
+    "sources": [
+      "https://www.openstreetmap.org/way/377233701"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-337",
+    "slug": "danforth-pewter-flagship-store-workshop-middlebury",
+    "name": "Danforth Pewter Flagship Store & Workshop",
+    "sources": [
+      "https://www.openstreetmap.org/way/378181351"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-338",
+    "slug": "lincoln-peak-vineyards-new-haven",
+    "name": "Lincoln Peak Vineyards",
+    "sources": [
+      "https://www.openstreetmap.org/way/450666779"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-339",
+    "slug": "godnicks-grand-furniture-rutland",
+    "name": "Godnicks Grand Furniture",
+    "sources": [
+      "https://www.openstreetmap.org/way/511143082"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-340",
+    "slug": "lost-nation-brewing-morrisville",
+    "name": "Lost Nation Brewing",
+    "sources": [
+      "https://www.openstreetmap.org/way/541090412"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-341",
+    "slug": "big-barn-furniture-vergennes",
+    "name": "Big Barn Furniture",
+    "sources": [
+      "https://www.openstreetmap.org/way/550177024"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-342",
+    "slug": "middlebury-fence-co-llc-new-haven",
+    "name": "Middlebury Fence Co LLC",
+    "sources": [
+      "https://www.openstreetmap.org/way/551972516"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-343",
+    "slug": "von-bargen-s-jewelry-stowe",
+    "name": "Von Bargen's Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/way/558905111"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-344",
+    "slug": "stowe-cider-stowe",
+    "name": "Stowe Cider",
+    "sources": [
+      "https://www.openstreetmap.org/way/558906065"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-345",
+    "slug": "von-trapp-brewery-stowe",
+    "name": "von Trapp Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/way/559180191"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-346",
+    "slug": "village-garage-bennington",
+    "name": "Village Garage",
+    "sources": [
+      "https://www.openstreetmap.org/way/570002006"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-347",
+    "slug": "a-l-machining-barre",
+    "name": "A & L Machining",
+    "sources": [
+      "https://www.openstreetmap.org/way/581021491"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-348",
+    "slug": "vermont-tree-goods-bristol",
+    "name": "Vermont Tree Goods",
+    "sources": [
+      "https://www.openstreetmap.org/way/608724262"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-349",
+    "slug": "hermit-thrush-brewery-brattleboro",
+    "name": "Hermit Thrush Brewery",
+    "sources": [
+      "https://www.openstreetmap.org/way/615256211"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-350",
+    "slug": "the-local-bennington",
+    "name": "The Local",
+    "sources": [
+      "https://www.openstreetmap.org/way/634366577"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-351",
+    "slug": "vermont-gift-barn-south-burlington",
+    "name": "Vermont Gift Barn",
+    "sources": [
+      "https://www.openstreetmap.org/way/667266615"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-352",
+    "slug": "ann-roche-casual-furniture-kasazza-kids-south-burlington",
+    "name": "Ann Roche Casual Furniture/Kasazza Kids",
+    "sources": [
+      "https://www.openstreetmap.org/way/667278017"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-353",
+    "slug": "crafty-li-l-gift-shop-montgomery",
+    "name": "Crafty Li'l Gift Shop",
+    "sources": [
+      "https://www.openstreetmap.org/way/671953281"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-354",
+    "slug": "allard-s-unfinished-furniture-white-river-junction",
+    "name": "Allard's Unfinished Furniture",
+    "sources": [
+      "https://www.openstreetmap.org/way/680142474"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-355",
+    "slug": "ardesh-finds-and-furnishings-shelburne",
+    "name": "Ardesh Finds and Furnishings",
+    "sources": [
+      "https://www.openstreetmap.org/way/775036692"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-356",
+    "slug": "woodchuck-cider-middlebury",
+    "name": "Woodchuck Cider",
+    "sources": [
+      "https://www.openstreetmap.org/way/793051539"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-357",
+    "slug": "hb-energy-solutions-springfield",
+    "name": "HB Energy Solutions",
+    "sources": [
+      "https://www.openstreetmap.org/way/807043309"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-358",
+    "slug": "portland-glass-of-barre-barre",
+    "name": "Portland Glass of Barre",
+    "sources": [
+      "https://www.openstreetmap.org/way/830371742"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-359",
+    "slug": "novello-furniture-berlin",
+    "name": "Novello Furniture",
+    "sources": [
+      "https://www.openstreetmap.org/way/830372267"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-360",
+    "slug": "norway-sons-inc-barre",
+    "name": "Norway & Sons Inc",
+    "sources": [
+      "https://www.openstreetmap.org/way/831298272"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-361",
+    "slug": "rent-a-center-barre",
+    "name": "Rent-A-Center",
+    "sources": [
+      "https://www.openstreetmap.org/way/831328926"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-362",
+    "slug": "vermont-machining-company-inc-barre",
+    "name": "Vermont Machining Company, Inc.",
+    "sources": [
+      "https://www.openstreetmap.org/way/832668573"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-363",
+    "slug": "thrifty-gifts-williamstown",
+    "name": "Thrifty GIfts",
+    "sources": [
+      "https://www.openstreetmap.org/way/833587014"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-364",
+    "slug": "dan-freeman-s-leatherworks-middlebury",
+    "name": "Dan Freeman's Leatherworks",
+    "sources": [
+      "https://www.openstreetmap.org/way/837189569"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-365",
+    "slug": "j-w-d-e-ryan-vergennes",
+    "name": "J.W.&D.E. Ryan",
+    "sources": [
+      "https://www.openstreetmap.org/way/838617435"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-366",
+    "slug": "vermont-spirits-white-river-junction",
+    "name": "Vermont Spirits",
+    "sources": [
+      "https://www.openstreetmap.org/way/866037117"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-367",
+    "slug": "green-mountain-fire-hammer-quechee",
+    "name": "Green Mountain Fire & Hammer",
+    "sources": [
+      "https://www.openstreetmap.org/way/866037118"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-368",
+    "slug": "vermod-wilder",
+    "name": "Vermod",
+    "sources": [
+      "https://www.openstreetmap.org/way/896905893"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-369",
+    "slug": "vermont-stone-horticulture-colchester",
+    "name": "Vermont Stone & Horticulture",
+    "sources": [
+      "https://www.openstreetmap.org/way/913350779"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-370",
+    "slug": "mack-arlington",
+    "name": "Mack",
+    "sources": [
+      "https://www.openstreetmap.org/way/925475606"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-371",
+    "slug": "silo-distillery-windsor",
+    "name": "Silo Distillery",
+    "sources": [
+      "https://www.openstreetmap.org/way/935628507"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-372",
+    "slug": "grafton-village-cheese-company-grafton",
+    "name": "Grafton Village Cheese Company",
+    "sources": [
+      "https://www.openstreetmap.org/way/940997751"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-373",
+    "slug": "palmer-lane-maple-jericho",
+    "name": "Palmer Lane Maple",
+    "sources": [
+      "https://www.openstreetmap.org/way/948433079"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-374",
+    "slug": "vermont-woodshed-underhill",
+    "name": "Vermont Woodshed",
+    "sources": [
+      "https://www.openstreetmap.org/way/964977906"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-375",
+    "slug": "r-e-morgan-sons-inc-woodstock",
+    "name": "R.E. Morgan & Sons inc.",
+    "sources": [
+      "https://www.openstreetmap.org/way/980981711"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-376",
+    "slug": "knit-1-purl-1-manchester-center",
+    "name": "Knit 1 Purl 1",
+    "sources": [
+      "https://www.openstreetmap.org/way/985676249"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-377",
+    "slug": "cat-bird-studio-manchester",
+    "name": "Cat Bird Studio",
+    "sources": [
+      "https://www.openstreetmap.org/way/986073443"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-378",
+    "slug": "lake-champlain-chocolates-stowe",
+    "name": "Lake Champlain Chocolates",
+    "sources": [
+      "https://www.openstreetmap.org/way/986768286"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-379",
+    "slug": "flying-cow-signs-manchester-center",
+    "name": "Flying Cow Signs",
+    "sources": [
+      "https://www.openstreetmap.org/way/987549619"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-380",
+    "slug": "southern-vermont-signsworks-manchester-center",
+    "name": "Southern Vermont Signsworks",
+    "sources": [
+      "https://www.openstreetmap.org/way/987678186"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-381",
+    "slug": "nina-jewelry-manchester-center",
+    "name": "Nina Jewelry",
+    "sources": [
+      "https://www.openstreetmap.org/way/987776602"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-382",
+    "slug": "copeland-furniture-factory-outlet-bradford",
+    "name": "Copeland Furniture Factory Outlet",
+    "sources": [
+      "https://www.openstreetmap.org/way/992480319"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-383",
+    "slug": "frost-beer-works-hinesburg",
+    "name": "Frost Beer Works",
+    "sources": [
+      "https://www.openstreetmap.org/way/1018818878"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-384",
+    "slug": "champlain-valley-plumbing-and-heating-bristol",
+    "name": "Champlain Valley Plumbing and Heating",
+    "sources": [
+      "https://www.openstreetmap.org/way/1037411986"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-385",
+    "slug": "astrobridge-artistry-montpelier",
+    "name": "Astrobridge Artistry",
+    "sources": [
+      "https://www.openstreetmap.org/way/1058224366"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-386",
+    "slug": "georgia-mountain-maples-milton",
+    "name": "Georgia Mountain Maples",
+    "sources": [
+      "https://www.openstreetmap.org/way/1152578109"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-387",
+    "slug": "roadside-pint-east-haven",
+    "name": "Roadside Pint",
+    "sources": [
+      "https://www.openstreetmap.org/way/1174062452"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-388",
+    "slug": "holden-s-cemetery-maintenance-and-memorials-clarendon",
+    "name": "Holden's Cemetery Maintenance and Memorials",
+    "sources": [
+      "https://www.openstreetmap.org/way/1226245567"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-389",
+    "slug": "the-gift-garden-bennington",
+    "name": "The Gift Garden",
+    "sources": [
+      "https://www.openstreetmap.org/way/1371217244"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-390",
+    "slug": "palmer-s-sugarhouse-shelburne",
+    "name": "Palmer's Sugarhouse",
+    "sources": [
+      "https://www.openstreetmap.org/way/1373674047"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-391",
+    "slug": "richard-electric-wilder",
+    "name": "Richard Electric",
+    "sources": [
+      "https://www.openstreetmap.org/way/1377068874"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  },
+  {
+    "id": "business-mivt-392",
+    "slug": "manchester-hot-glass-manchester",
+    "name": "Manchester Hot Glass",
+    "sources": [
+      "https://www.openstreetmap.org/way/1385263129"
+    ],
+    "existing_seed": false,
+    "notes": "Facts (name, town, category, and contact fields) come from the cited public sources. The description is an original editorial draft and is not copied from those sources. isVerified stays false until a field review."
+  }
+]

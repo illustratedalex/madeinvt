@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { ArticleCard } from "@/components/public/ArticleCard";
+import { getDraftGuides } from "@/lib/content/madeinvtContent";
 import { createPageMetadata } from "@/lib/seo";
 import { getPublishedArticles } from "@/repositories/ArticleRepository";
 
@@ -22,7 +23,9 @@ export default async function GuidesPage({ searchParams }: GuidesPageProps) {
   const category = params.category?.trim().toLowerCase() || "all";
 
   const loadedArticles = await getPublishedArticles();
-  const articles = Array.isArray(loadedArticles) ? loadedArticles : [];
+  const publishedArticles = Array.isArray(loadedArticles) ? loadedArticles : [];
+  const draftSlugs = new Set(publishedArticles.map((article) => article.slug));
+  const articles = [...publishedArticles, ...getDraftGuides().filter((article) => !draftSlugs.has(article.slug))];
   const featuredArticles = articles.filter((article) => article.featured).slice(0, 3);
 
   const articleTypes = [...new Set(articles.map((article) => article.articleType))].sort((a, b) => a.localeCompare(b));

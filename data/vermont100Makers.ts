@@ -1,3 +1,5 @@
+import importedMakers from "@/data/madeinvt/makers.json";
+import { mergeVermontMakers } from "@/lib/makers/mergeVermontMakers";
 import type {
   Vermont100Maker,
   Vermont100MakerCategory,
@@ -286,3 +288,6 @@ export const vermont100Makers: Vermont100Maker[] = seeds.slice(0, 100).map((seed
     contactEmail: seed.contactEmail ?? "",
   };
 });
+
+/** Curated Vermont 100 records plus drafted statewide makers, without duplicate name/town pairs. */
+export const makerDirectory: Vermont100Maker[] = mergeVermontMakers(vermont100Makers, importedMakers).makers;
