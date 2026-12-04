@@ -7,8 +7,8 @@ import { getCategoryPages } from "@/lib/content/madeinvtContent";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Vermont Maker Categories | MadeInVT",
-  description: "Browse draft category pages for Vermont glass, pottery, fiber, food, wood, metal, galleries, breweries, and distilleries.",
+  title: "Vermont Maker, Shopping & Business Categories | MadeInVT",
+  description: "Explore Vermont directory categories including local shops, craft studios, food makers, museums and attractions. Browse by category or region.",
   path: "/categories",
 });
 
@@ -21,14 +21,15 @@ export default function CategoriesPage() {
       <section className="mx-auto max-w-5xl space-y-6 px-6 py-10 sm:px-8 lg:px-10">
         <header className="space-y-3">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#1f3b2f]">Draft directory</p>
-          <h1 className="text-4xl font-semibold text-slate-900">Maker categories</h1>
+          <h1 className="text-4xl font-semibold text-slate-900">Explore Vermont by category</h1>
           <p className="max-w-3xl text-base leading-8 text-slate-700">
-            Category pages from the drafted MadeInVT directory. Listings on these pages stay basic, unclaimed, and unverified.
+            Browse {pages.length} categories of shops, makers, studios and places to visit. Draft listings are basic, unclaimed and unverified.
           </p>
-          <p className="text-sm font-semibold text-[#1f3b2f]">
+          <p className="flex flex-wrap gap-4 text-sm font-semibold text-[#1f3b2f]">
+            <Link href="/categories/shopping" className="underline underline-offset-4">Shopping</Link>
             <Link href="/regions" className="underline underline-offset-4">Browse regions</Link>
-            {" · "}
-            <Link href="/businesses" className="underline underline-offset-4">All studios</Link>
+            <Link href="/businesses" className="underline underline-offset-4">All businesses</Link>
+            <Link href="/makers" className="underline underline-offset-4">Maker directory</Link>
           </p>
         </header>
         <div className="grid gap-4">
