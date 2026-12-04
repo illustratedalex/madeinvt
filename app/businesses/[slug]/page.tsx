@@ -18,6 +18,7 @@ import {
 import { getBusinessListingBySlugWithLiveClaimStatus } from "@/lib/businessListings.server";
 import { getBusinessRelationshipSnapshot } from "@/lib/graph/RelationshipQueries";
 import { getListingProvenance } from "@/lib/content/listingProvenance";
+import { getCategoryPages, getRegionPages } from "@/lib/content/madeinvtContent";
 import { createPageMetadata } from "@/lib/seo";
 
 interface BusinessPageProps {
@@ -65,6 +66,8 @@ export default async function BusinessPage({ params }: BusinessPageProps) {
   }
 
   const provenance = getListingProvenance(listing);
+  const categoryPages = getCategoryPages().filter((page) => page.categories.includes(listing.category));
+  const regionPages = getRegionPages().filter((page) => page.counties.includes(listing.county));
   const claimMessage = listing.claimStatus === "unclaimed"
     ? "Own this business? Claim this listing to help keep your information current and unlock partner tools."
     : listing.claimStatus === "pending"
@@ -98,6 +101,10 @@ export default async function BusinessPage({ params }: BusinessPageProps) {
           <p className="mt-3 text-lg text-slate-700">
             {getBusinessListingCategoryIcon(listing.category)} {listing.category} in {listing.town}, {listing.county}
           </p>
+          <nav aria-label="Explore related categories and regions" className="mt-3 flex flex-wrap gap-3 text-sm font-semibold text-[#1f3b2f]">
+            {categoryPages.map((page) => <Link key={page.slug} href={`/categories/${page.slug}`} className="underline underline-offset-4">{page.title}</Link>)}
+            {regionPages.map((page) => <Link key={page.slug} href={`/regions/${page.slug}`} className="underline underline-offset-4">{page.title}</Link>)}
+          </nav>
           <p className="mt-5 max-w-3xl text-base leading-8 text-slate-700">{listing.description}</p>
         </div>
       </section>

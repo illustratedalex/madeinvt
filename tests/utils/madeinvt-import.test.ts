@@ -65,7 +65,7 @@ describe("MadeInVT draft import", () => {
     const regions = getRegionPages();
     const categories = getCategoryPages();
     expect(regions).toHaveLength(4);
-    expect(categories).toHaveLength(8);
+    expect(categories).toHaveLength(17);
 
     const countyOwners = new Map<string, string>();
     for (const region of regions) {

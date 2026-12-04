@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import { MakerDNA } from "@/components/makers/MakerDNA";
 import { getApprovedMakerGalleryImages } from "@/lib/makers/gallery";
 import { createPageMetadata } from "@/lib/seo";
+import { getCategoryPages } from "@/lib/content/madeinvtContent";
 import { makerDirectory } from "@/data/vermont100Makers";
 import type { MakerDNA as MakerDNAType } from "@/types/MakerDNA";
 
@@ -110,6 +111,9 @@ export default async function MakerProfilePage({ params }: MakerPageProps) {
   }
 
   const makerDNA = buildMakerDNA(slug);
+  const categoryPages = getCategoryPages().filter((page) =>
+    page.categories.includes(maker.craft) || (maker.category !== "Home Decor" && page.categories.includes(maker.category)),
+  );
   const relatedMakers = makerDirectory
     .filter((entry) => entry.id !== maker.id && (entry.category === maker.category || entry.region === maker.region))
     .slice(0, 6);
@@ -127,6 +131,10 @@ export default async function MakerProfilePage({ params }: MakerPageProps) {
           <p className="mt-3 max-w-3xl text-base leading-8 text-slate-200">
             {maker.craft}
           </p>
+          <nav aria-label="Explore maker categories" className="mt-3 flex flex-wrap gap-3 text-sm font-semibold text-slate-200">
+            <Link href="/categories" className="underline underline-offset-4">All categories</Link>
+            {categoryPages.map((page) => <Link key={page.slug} href={`/categories/${page.slug}`} className="underline underline-offset-4">{page.title}</Link>)}
+          </nav>
           <div className="mt-4 flex flex-wrap gap-2 text-sm">
             <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1">{maker.studio || "Studio details pending"}</span>
             <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1">{maker.town || "Town pending"}{maker.region ? ` · ${maker.region}` : ""}</span>
