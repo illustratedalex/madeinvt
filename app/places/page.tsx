@@ -1,20 +1,15 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { FeatureGate } from "@/components/FeatureGate";
 import { ComingSoon } from "@/components/public/ComingSoon";
-import { PlaceCard } from "@/components/public/PlaceCard";
-import { PublicSearchFilters } from "@/components/public/PublicSearchFilters";
+import { PlacesDirectory } from "@/components/public/PlacesDirectory";
+import { PlacesDirectoryClient } from "@/components/public/PlacesDirectoryClient";
 import { createPageMetadata } from "@/lib/seo";
 import { getPlaces } from "@/repositories/PlaceRepository";
 
-interface PlacesPageProps {
-  searchParams: Promise<{
-    q?: string;
-    type?: string;
-    category?: string;
-  }>;
-}
+export const revalidate = 3600;
 
 export const metadata: Metadata = createPageMetadata({
   title: "Explore Vermont Makers | MadeInVT",
@@ -22,34 +17,10 @@ export const metadata: Metadata = createPageMetadata({
   path: "/places",
 });
 
-export default async function PlacesPage({ searchParams }: PlacesPageProps) {
-  const params = await searchParams;
-  const search = params.q?.trim() ?? "";
-  const placeType = params.type?.trim() || "All";
-  const category = params.category?.trim() || "All";
-
+export default async function PlacesPage() {
   const loadedPlaces = await getPlaces();
   const safePlaces = Array.isArray(loadedPlaces) ? loadedPlaces : [];
   const allPublished = safePlaces.filter((place) => place.status === "published");
-
-  const placeTypes = [...new Set(allPublished.map((place) => place.placeType))].sort((a, b) => a.localeCompare(b));
-  const categories = [...new Set(allPublished.flatMap((place) => (Array.isArray(place.categories) ? place.categories : [])))].sort((a, b) => a.localeCompare(b));
-
-  const featuredPlaces = allPublished.filter((place) => place.featured).slice(0, 4);
-
-  const filteredPlaces = allPublished.filter((place) => {
-    const matchesSearch =
-      !search ||
-      [place.name, place.description, place.city, place.placeType, ...(Array.isArray(place.categories) ? place.categories : []), ...(Array.isArray(place.tags) ? place.tags : [])]
-        .join(" ")
-        .toLowerCase()
-        .includes(search.toLowerCase());
-
-    const matchesType = placeType === "All" || place.placeType === placeType;
-    const matchesCategory = category === "All" || (Array.isArray(place.categories) && place.categories.includes(category));
-
-    return matchesSearch && matchesType && matchesCategory;
-  });
 
   return (
     <FeatureGate
@@ -76,40 +47,9 @@ export default async function PlacesPage({ searchParams }: PlacesPageProps) {
       </section>
 
       <section className="mx-auto max-w-7xl space-y-8 px-6 py-10 sm:px-8 lg:px-10">
-        <PublicSearchFilters search={search} placeType={placeType} category={category} placeTypes={placeTypes} categories={categories} />
-
-        {featuredPlaces.length ? (
-          <section className="space-y-4">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-(--color-pine)">Featured Makers</p>
-              <h2 className="mt-2 text-3xl font-semibold text-slate-900">Editor favorites for this season</h2>
-            </div>
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {featuredPlaces.map((place) => (
-                <PlaceCard key={place.id} place={place} />
-              ))}
-            </div>
-          </section>
-        ) : null}
-
-        <section className="space-y-4">
-          <div className="flex flex-wrap items-end justify-between gap-2">
-            <h2 className="text-3xl font-semibold text-slate-900">Browse all makers</h2>
-            <p className="text-sm text-slate-600">{filteredPlaces.length} result{filteredPlaces.length === 1 ? "" : "s"}</p>
-          </div>
-
-          {filteredPlaces.length ? (
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {filteredPlaces.map((place) => (
-                <PlaceCard key={place.id} place={place} />
-              ))}
-            </div>
-          ) : (
-            <div className="rounded-[24px] border border-[#e8dfc8] bg-white p-6 text-sm leading-7 text-slate-700 shadow-sm">
-              No makers match those filters yet. Try a different category or maker type.
-            </div>
-          )}
-        </section>
+        <Suspense fallback={<PlacesDirectory places={allPublished} />}>
+          <PlacesDirectoryClient places={allPublished} />
+        </Suspense>
       </section>
 
       <Footer />

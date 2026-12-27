@@ -1,5 +1,7 @@
 import "server-only";
+import { cache } from "react";
 import { basicBusinessListings } from "@/data/basicBusinessListings";
+import { PUBLIC_DATA_REVALIDATE_SECONDS } from "@/lib/cache/publicData";
 import type { BusinessListing } from "@/types/BusinessListing";
 import type { BusinessClaim, BusinessClaimInput, ClaimReviewInput, ClaimStatus } from "@/types/Claim";
 
@@ -387,7 +389,7 @@ export async function isActiveBusinessOwner(userId: string, businessListingId: s
   return rows.length > 0;
 }
 
-export async function getBusinessClaimStatusMap(): Promise<ClaimStatusMap> {
+async function loadBusinessClaimStatusMap(): Promise<ClaimStatusMap> {
   const statusMap: ClaimStatusMap = new Map();
 
   if (!hasSupabaseServiceRoleEnv()) {
@@ -398,13 +400,13 @@ export async function getBusinessClaimStatusMap(): Promise<ClaimStatusMap> {
 
   const ownersResponse = await fetch(
     `${url}/rest/v1/business_listing_owners?select=business_listing_id&status=eq.active`,
-    { method: "GET", headers: restHeaders(serviceRoleKey), cache: "no-store" },
+    { method: "GET", headers: restHeaders(serviceRoleKey), next: { revalidate: PUBLIC_DATA_REVALIDATE_SECONDS } },
   );
   const owners = await parseJsonResponse<BusinessOwnerRow[]>(ownersResponse);
 
   const pendingResponse = await fetch(
     `${url}/rest/v1/business_claims?select=business_listing_id&status=eq.pending`,
-    { method: "GET", headers: restHeaders(serviceRoleKey), cache: "no-store" },
+    { method: "GET", headers: restHeaders(serviceRoleKey), next: { revalidate: PUBLIC_DATA_REVALIDATE_SECONDS } },
   );
   const pending = await parseJsonResponse<BusinessOwnerRow[]>(pendingResponse);
 
@@ -420,3 +422,5 @@ export async function getBusinessClaimStatusMap(): Promise<ClaimStatusMap> {
 
   return statusMap;
 }
+
+export const getBusinessClaimStatusMap = cache(loadBusinessClaimStatusMap);

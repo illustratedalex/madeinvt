@@ -48,6 +48,7 @@ import { getStoryByPlace } from "@/repositories/StoryRepository";
 import type { Place } from "@/types/Place";
 import type { MakerDNA as MakerDNAType } from "@/types/MakerDNA";
 import type { Story } from "@/types/Story";
+import { PlaceUpgradeNotice } from "@/components/public/PlaceUpgradeNotice";
 import { PlacePassportCTA } from "@/components/public/PlacePassportCTA";
 import { PlacePlanningCTA } from "@/components/public/PlacePlanningCTA";
 import { TravelerExperiences } from "@/components/public/TravelerExperiences";
@@ -57,8 +58,9 @@ import { getVerificationByPlaceId } from "@/lib/repositories/VerificationReposit
 
 interface PlaceDetailPageProps {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ upgrade?: string }>;
 }
+
+export const revalidate = 3600;
 
 const MATERIAL_HINTS = [
   "wood",
@@ -168,9 +170,8 @@ export async function generateMetadata({ params }: PlaceDetailPageProps): Promis
   return createPlaceMetadata(place, story?.summary);
 }
 
-export default async function PlaceDetailPage({ params, searchParams }: PlaceDetailPageProps) {
+export default async function PlaceDetailPage({ params }: PlaceDetailPageProps) {
   const { slug } = await params;
-  const query = await searchParams;
   const place = await getPlaceBySlug(slug);
 
   if (!place || place.status !== "published") {
@@ -365,7 +366,6 @@ export default async function PlaceDetailPage({ params, searchParams }: PlaceDet
   const premiumEvents = allEvents.filter((event) => event.venuePlaceId === place.id).slice(0, 3);
   const premiumDeals = allDeals.filter((deal) => deal.placeId === place.id).slice(0, 3);
   const jsonLd = placeJsonLd(place);
-  const showUpgradeBusinessOnlyNotice = query.upgrade === "business-only";
 
   return (
     <main className="min-h-screen bg-(--color-cream) text-(--color-slate)">
@@ -409,11 +409,7 @@ export default async function PlaceDetailPage({ params, searchParams }: PlaceDet
       </HeroImage>
 
       <section className="mx-auto max-w-7xl space-y-6 px-6 py-10 sm:px-8 lg:px-10">
-        {showUpgradeBusinessOnlyNotice ? (
-          <div className="rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm font-medium text-amber-900">
-            Listing upgrades are only available for business listings.
-          </div>
-        ) : null}
+        <PlaceUpgradeNotice />
         {showPremiumProfile ? (
           <ContentSection
             title="Premium Business Profile"

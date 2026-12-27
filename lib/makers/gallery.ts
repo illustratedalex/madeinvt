@@ -1,5 +1,7 @@
 import "server-only";
 import { randomUUID } from "crypto";
+import { cache } from "react";
+import { PUBLIC_DATA_REVALIDATE_SECONDS } from "@/lib/cache/publicData";
 import { getSupabaseAdminClient, hasSupabaseServiceRoleEnv } from "@/lib/supabase/admin";
 import type { MakerGalleryImage, MakerGalleryImageStatus } from "@/types/MakerGallery";
 
@@ -236,7 +238,7 @@ export async function getMakerGalleryImagesForOwner(input: {
   return withSignedUrls(rows.map(mapRow));
 }
 
-export async function getApprovedMakerGalleryImages(makerSlug: string): Promise<MakerGalleryImage[]> {
+async function loadApprovedMakerGalleryImages(makerSlug: string): Promise<MakerGalleryImage[]> {
   if (!hasSupabaseServiceRoleEnv()) {
     return [];
   }
@@ -251,12 +253,14 @@ export async function getApprovedMakerGalleryImages(makerSlug: string): Promise<
   const response = await fetch(`${url}/rest/v1/maker_gallery_images?${query.toString()}`, {
     method: "GET",
     headers: restHeaders(serviceRoleKey),
-    cache: "no-store",
+    next: { revalidate: PUBLIC_DATA_REVALIDATE_SECONDS },
   });
 
   const rows = await parseJsonResponse<MakerGalleryImageRow[]>(response);
   return withSignedUrls(rows.map(mapRow));
 }
+
+export const getApprovedMakerGalleryImages = cache(loadApprovedMakerGalleryImages);
 
 export async function getMakerGalleryReviewQueue(status?: MakerGalleryImageStatus): Promise<MakerGalleryImage[]> {
   if (!hasSupabaseServiceRoleEnv()) {

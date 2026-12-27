@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { billingPlans, getCurrentBillingPlanLabel, getSquareBillingStatus } from "@/lib/billing/plans";
 import { isBusinessPlaceType } from "@/lib/businessClaims";
+import { getBusinessListingBySlug, getBusinessListings } from "@/lib/businessListings";
 import { getBusinessListingBySlugWithLiveClaimStatus } from "@/lib/businessListings.server";
 import { createPageMetadata } from "@/lib/seo";
 import { getPlaceBySlug } from "@/repositories/PlaceRepository";
@@ -14,9 +15,15 @@ interface BusinessUpgradePageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  return getBusinessListings().map((listing) => ({ slug: listing.slug }));
+}
+
 export async function generateMetadata({ params }: BusinessUpgradePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const listing = await getBusinessListingBySlugWithLiveClaimStatus(slug);
+  const listing = getBusinessListingBySlug(slug);
 
   if (!listing) {
     return {

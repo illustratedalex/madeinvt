@@ -14,6 +14,7 @@ import {
   getBusinessListingDescription,
   getBusinessListingStatusLabel,
   getBusinessListingStatusTone,
+  getBusinessListings,
 } from "@/lib/businessListings";
 import { getBusinessListingBySlugWithLiveClaimStatus } from "@/lib/businessListings.server";
 import { getBusinessRelationshipSnapshot } from "@/lib/graph/RelationshipQueries";
@@ -25,8 +26,14 @@ interface BusinessPageProps {
   params: Promise<{ slug: string }>;
 }
 
-async function buildBusinessMetadataDescription(slug: string) {
-  const listing = await getBusinessListingBySlugWithLiveClaimStatus(slug);
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  return getBusinessListings().map((listing) => ({ slug: listing.slug }));
+}
+
+function buildBusinessMetadataDescription(slug: string) {
+  const listing = getBusinessListingBySlug(slug);
   if (!listing) {
     return "Basic MadeInVT studio listing.";
   }
@@ -40,7 +47,7 @@ async function buildBusinessMetadataDescription(slug: string) {
 
 export async function generateMetadata({ params }: BusinessPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const listing = await getBusinessListingBySlugWithLiveClaimStatus(slug);
+  const listing = getBusinessListingBySlug(slug);
 
   if (!listing) {
     return createPageMetadata({
@@ -52,7 +59,7 @@ export async function generateMetadata({ params }: BusinessPageProps): Promise<M
 
   return createPageMetadata({
     title: `${listing.name} | MadeInVT Studios`,
-    description: await buildBusinessMetadataDescription(slug),
+    description: buildBusinessMetadataDescription(slug),
     path: `/businesses/${listing.slug}`,
   });
 }

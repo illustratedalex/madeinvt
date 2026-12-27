@@ -8,6 +8,8 @@ import { getCollections } from "@/lib/repositories/collectionRepository";
 import { getDraftContentPaths, getDraftGuides } from "@/lib/content/madeinvtContent";
 import { absoluteUrl } from "@/lib/seo";
 
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const businessListings = getBusinessListings();
   const [places, collections, events, articles, deals] = await Promise.all([
