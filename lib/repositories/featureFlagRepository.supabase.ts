@@ -13,22 +13,27 @@ function mapFeatureFlag(row: any): FeatureFlag {
   };
 }
 
+let cachedFlags: { expiresAt: number; flags: FeatureFlag[] } | null = null;
+const FEATURE_FLAG_CACHE_MS = 60_000;
+
 export async function getFeatureFlags(): Promise<FeatureFlag[]> {
+  if (cachedFlags && cachedFlags.expiresAt > Date.now()) {
+    return cachedFlags.flags.map((flag) => ({ ...flag }));
+  }
+
   const client: any = getSupabaseClient();
   const { data, error } = await client.from("feature_flags").select("*").is("archived_at", null).order("key", { ascending: true });
   if (error || !data) {
     throw new Error(`Failed to fetch feature flags from Supabase: ${error?.message ?? "unknown error"}`);
   }
-  return data.map(mapFeatureFlag);
+  const flags = data.map(mapFeatureFlag);
+  cachedFlags = { expiresAt: Date.now() + FEATURE_FLAG_CACHE_MS, flags };
+  return flags.map((flag: FeatureFlag) => ({ ...flag }));
 }
 
 export async function getFeatureFlag(key: FeatureFlagKey): Promise<FeatureFlag | null> {
-  const client: any = getSupabaseClient();
-  const { data, error } = await client.from("feature_flags").select("*").eq("key", key).is("archived_at", null).maybeSingle();
-  if (error) {
-    throw new Error(`Failed to fetch feature flag from Supabase: ${error.message}`);
-  }
-  return data ? mapFeatureFlag(data) : null;
+  const flags = await getFeatureFlags();
+  return flags.find((flag) => flag.key === key) ?? null;
 }
 
 export async function isFeatureEnabled(key: FeatureFlagKey): Promise<boolean> {
@@ -49,6 +54,7 @@ export async function updateFeatureFlag(key: FeatureFlagKey, enabled: boolean): 
   if (error) {
     throw new Error(`Failed to update feature flag in Supabase: ${error.message}`);
   }
+  cachedFlags = null;
   return data ? mapFeatureFlag(data) : null;
 }
 

@@ -37,21 +37,13 @@ export async function getFeatureFlags(): Promise<FeatureFlag[]> {
 }
 
 export async function getFeatureFlag(key: FeatureFlagKey): Promise<FeatureFlag | null> {
-  const repository = getPreferredRepository();
-  try {
-    return await repository.getFeatureFlag(key);
-  } catch {
-    return mockRepository.getFeatureFlag(key);
-  }
+  const flags = await getFeatureFlags();
+  return flags.find((flag) => flag.key === key) ?? null;
 }
 
 export async function isFeatureEnabled(key: FeatureFlagKey): Promise<boolean> {
-  const repository = getPreferredRepository();
-  try {
-    return await repository.isFeatureEnabled(key);
-  } catch {
-    return mockRepository.isFeatureEnabled(key);
-  }
+  const flag = await getFeatureFlag(key);
+  return Boolean(flag?.enabled);
 }
 
 export async function updateFeatureFlag(key: FeatureFlagKey, enabled: boolean): Promise<FeatureFlag | null> {

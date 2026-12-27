@@ -1,9 +1,10 @@
 import "server-only";
+import { cache } from "react";
 import { basicBusinessListings } from "@/data/basicBusinessListings";
 import { getBusinessClaimStatusMap } from "@/lib/claims/liveClaims";
 import type { BusinessListing } from "@/types/BusinessListing";
 
-export async function getBusinessListingsWithLiveClaimStatus(): Promise<BusinessListing[]> {
+async function loadBusinessListingsWithLiveClaimStatus(): Promise<BusinessListing[]> {
   const statusMap = await getBusinessClaimStatusMap();
 
   if (!statusMap.size) {
@@ -22,6 +23,8 @@ export async function getBusinessListingsWithLiveClaimStatus(): Promise<Business
     };
   });
 }
+
+export const getBusinessListingsWithLiveClaimStatus = cache(loadBusinessListingsWithLiveClaimStatus);
 
 export async function getBusinessListingBySlugWithLiveClaimStatus(slug: string): Promise<BusinessListing | null> {
   const listings = await getBusinessListingsWithLiveClaimStatus();

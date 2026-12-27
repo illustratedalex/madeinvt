@@ -45,6 +45,8 @@ const materialHints: Record<string, string[]> = {
   "Musical Instruments": ["Wood", "Metal"],
 };
 
+export const revalidate = 300;
+
 export async function generateStaticParams() {
   return makerDirectory.map((maker) => ({ slug: maker.slug }));
 }

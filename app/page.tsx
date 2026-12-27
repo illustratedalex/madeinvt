@@ -11,6 +11,8 @@ import { createPageMetadata } from "@/lib/seo";
 import { weeklyIssue } from "@/data/weeklyIssue";
 import { vermont100Makers } from "@/data/vermont100Makers";
 
+export const revalidate = 300;
+
 export const metadata = createPageMetadata({
   title: "MadeInVT | Vermont Makers, Artisans & Handcrafted Goods",
   description: "Explore handcrafted goods, artisan workshops, local creators, and the stories behind Vermont craftsmanship.",

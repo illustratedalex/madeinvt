@@ -1,20 +1,15 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { FeatureGate } from "@/components/FeatureGate";
-import { CollectionCard } from "@/components/public/CollectionCard";
-import { CollectionFilters } from "@/components/public/CollectionFilters";
 import { ComingSoon } from "@/components/public/ComingSoon";
+import { CollectionsDirectory } from "@/components/public/CollectionsDirectory";
+import { CollectionsDirectoryClient } from "@/components/public/CollectionsDirectoryClient";
 import { createPageMetadata } from "@/lib/seo";
 import { getCollections } from "@/lib/repositories/collectionRepository";
 
-interface CollectionsPageProps {
-  searchParams: Promise<{
-    q?: string;
-    season?: string;
-    audience?: string;
-  }>;
-}
+export const revalidate = 3600;
 
 export const metadata: Metadata = createPageMetadata({
   title: "Maker Collections for Vermont",
@@ -22,34 +17,10 @@ export const metadata: Metadata = createPageMetadata({
   path: "/collections",
 });
 
-export default async function CollectionsPage({ searchParams }: CollectionsPageProps) {
-  const params = await searchParams;
-  const search = params.q?.trim() ?? "";
-  const season = params.season?.trim() || "All";
-  const audience = params.audience?.trim() || "All";
-
+export default async function CollectionsPage() {
   const loadedCollections = await getCollections();
   const safeCollections = Array.isArray(loadedCollections) ? loadedCollections : [];
   const allPublished = safeCollections.filter((collection) => collection.status === "published");
-
-  const seasons = [...new Set(allPublished.map((collection) => collection.season))].sort((a, b) => a.localeCompare(b));
-  const audiences = [...new Set(allPublished.map((collection) => collection.audience))].sort((a, b) => a.localeCompare(b));
-
-  const featuredCollections = allPublished.filter((collection) => collection.featured).slice(0, 4);
-
-  const filteredCollections = allPublished.filter((collection) => {
-    const matchesSearch =
-      !search ||
-      [collection.title, collection.subtitle, collection.description, collection.season, collection.audience, ...(Array.isArray(collection.tags) ? collection.tags : [])]
-        .join(" ")
-        .toLowerCase()
-        .includes(search.toLowerCase());
-
-    const matchesSeason = season === "All" || collection.season === season;
-    const matchesAudience = audience === "All" || collection.audience === audience;
-
-    return matchesSearch && matchesSeason && matchesAudience;
-  });
 
   return (
     <FeatureGate
@@ -76,40 +47,9 @@ export default async function CollectionsPage({ searchParams }: CollectionsPageP
       </section>
 
       <section className="mx-auto max-w-7xl space-y-8 px-6 py-10 sm:px-8 lg:px-10">
-        <CollectionFilters search={search} season={season} audience={audience} seasons={seasons} audiences={audiences} />
-
-        {featuredCollections.length ? (
-          <section className="space-y-4">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-(--color-pine)">Featured collections</p>
-              <h2 className="mt-2 text-3xl font-semibold text-slate-900">Popular maker collections</h2>
-            </div>
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {featuredCollections.map((collection) => (
-                <CollectionCard key={collection.id} collection={collection} />
-              ))}
-            </div>
-          </section>
-        ) : null}
-
-        <section className="space-y-4">
-          <div className="flex flex-wrap items-end justify-between gap-2">
-            <h2 className="text-3xl font-semibold text-slate-900">Browse all collections</h2>
-            <p className="text-sm text-slate-600">{filteredCollections.length} result{filteredCollections.length === 1 ? "" : "s"}</p>
-          </div>
-
-          {filteredCollections.length ? (
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {filteredCollections.map((collection) => (
-                <CollectionCard key={collection.id} collection={collection} />
-              ))}
-            </div>
-          ) : (
-            <div className="rounded-[24px] border border-[#e8dfc8] bg-white p-6 text-sm leading-7 text-slate-700 shadow-sm">
-              No collections match those filters yet. Try another craft keyword, season, or audience.
-            </div>
-          )}
-        </section>
+        <Suspense fallback={<CollectionsDirectory collections={allPublished} />}>
+          <CollectionsDirectoryClient collections={allPublished} />
+        </Suspense>
       </section>
 
       <Footer />
